@@ -6,8 +6,8 @@
     "trl_source": "TKT Terverifikasi",
     "sector_rule": "Sektor Utama menggunakan item [1] jika sumber berisi beberapa sektor",
     "wholesale_rule": "ORPP/ORHL mengecualikan kode 46xxx dan judul Perdagangan Besar",
-    "total_records": 302,
-    "trl_6_plus_total": 60
+    "total_records": 301,
+    "trl_6_plus_total": 59
   },
   "records": [
     {
@@ -3603,28 +3603,6 @@
     {
       "or": "ORHL",
       "nomor_ki": "P00202510394",
-      "judul_ki": "METODE OPTIMASI PROTOKOL REGENERASI KALUS  SOMATIK EMBRIOGENIK TEBU (Saccharum officinarum L.)  DENGAN KOMBINASI SUMBER KARBON DAN HORMON  PERTUMBUHAN TANAMAN",
-      "jenis_ki": "Paten",
-      "trl": 6,
-      "sektor_utama": "Pertanian/Bioteknologi Tanaman",
-      "kbli": [
-        {
-          "rank": 1,
-          "kode": "01309",
-          "judul": null
-        },
-        {
-          "rank": 2,
-          "kode": "72105",
-          "judul": null
-        }
-      ],
-      "justifikasi": "Abstrak menghasilkan protokol regenerasi kalus embriogenik tebu secara in vitro untuk penyediaan bahan tanaman dan mendukung rekayasa genetika. 01309 mewakili pembiakan tanaman, sedangkan 72105 merepresentasikan layanan/aktivitas R&D pertanian sebagai jalur sekunder.",
-      "trl_6_plus": true
-    },
-    {
-      "or": "ORHL",
-      "nomor_ki": "P00202510394",
       "judul_ki": "METODE OPTIMASI PROTOKOL REGENERASI KALUS SOMATIK EMBRYOGENIK TEBU (Saccharum officinarum L.) DENGAN KOMBINASI SUMBER KARBON DAN HORMON PERTUMBUHAN TANAMAN",
       "jenis_ki": "Paten",
       "trl": 6,
@@ -4211,33 +4189,6 @@
     {
       "or": "ORNM",
       "nomor_ki": "P00202311480",
-      "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN BAHAN PENYEMAIAN AWAN DAN WADAHNYA UNTUK MODIFIKASI CUACA DENGAN METODE PELONTAR",
-      "jenis_ki": "Paten",
-      "trl": 3,
-      "sektor_utama": "Industri Kimia & Biokimia",
-      "kbli": [
-        {
-          "rank": 1,
-          "kode": "20299",
-          "judul": "Industri Barang Kimia Lainnya YTDL"
-        },
-        {
-          "rank": 2,
-          "kode": "20119",
-          "judul": "Industri Kimia Dasar Organik Lainnya"
-        },
-        {
-          "rank": 3,
-          "kode": "28299",
-          "judul": "Industri Mesin Keperluan Khusus Lainnya YTDL"
-        }
-      ],
-      "justifikasi": "Objek KI mencakup komposisi bahan penyemaian awan dan wadah/pelontarnya; KBLI kimia menjadi prioritas untuk komposisi, dengan mesin khusus sebagai aktivitas pendukung.",
-      "trl_6_plus": false
-    },
-    {
-      "or": "ORNM",
-      "nomor_ki": "P00202311480",
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN KOMPOSIT EPOKSI SYNTACTIC FOAM SEBAGAI PELAMPUNG LAUT DALAM",
       "jenis_ki": "Paten",
       "trl": 3,
@@ -4678,6 +4629,33 @@
         }
       ],
       "justifikasi": "[1] PROSES PEMBUATAN FILM BIOKOMPOSIT DARI PATI SAGU HMT DENGAN PENAMBAHAN SELULOSA MIKROKRISTAL DAN EKSTRAK SECANG SERTA PRODUK YANG DIHASILKANNYA diproduksi sebagai material film/bioplastik.\n [2] PROSES PEMBUATAN FILM BIOKOMPOSIT DARI PATI SAGU HMT DENGAN PENAMBAHAN SELULOSA MIKROKRISTAL DAN EKSTRAK SECANG SERTA PRODUK YANG DIHASILKANNYA didistribusikan melalui jalur perdagangan besar bahan/material.",
+      "trl_6_plus": false
+    },
+    {
+      "or": "ORNM",
+      "nomor_ki": "P00202415443",
+      "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN BAHAN PENYEMAIAN AWAN DAN WADAHNYA UNTUK MODIFIKASI CUACA DENGAN METODE PELONTAR",
+      "jenis_ki": "Paten",
+      "trl": 3,
+      "sektor_utama": "Industri Kimia & Biokimia",
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "20299",
+          "judul": "Industri Barang Kimia Lainnya YTDL"
+        },
+        {
+          "rank": 2,
+          "kode": "20119",
+          "judul": "Industri Kimia Dasar Organik Lainnya"
+        },
+        {
+          "rank": 3,
+          "kode": "28299",
+          "judul": "Industri Mesin Keperluan Khusus Lainnya YTDL"
+        }
+      ],
+      "justifikasi": "Objek KI mencakup komposisi bahan penyemaian awan dan wadah/pelontarnya; KBLI kimia menjadi prioritas untuk komposisi, dengan mesin khusus sebagai aktivitas pendukung.",
       "trl_6_plus": false
     },
     {
