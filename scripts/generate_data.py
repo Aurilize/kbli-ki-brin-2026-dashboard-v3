@@ -1,187 +1,108 @@
 #!/usr/bin/env python3
+"""Generate dashboard data.json from the verified TKT audit and KI master workbooks.
+
+Usage:
+  python generate_data.py Audit_TKT_KI_BRIN_revisi.xlsx "KI BRIN_07102026 (4).xlsx" -o data.json
+
+Requires: python -m pip install openpyxl
 """
-Generate dashboard data from the Excel master.
-Single source for current dashboard:
-  - Dashboard Data sheet in the master workbook
-  - TKT/TRL = TKT Terverifikasi
-  - Sektor Utama = first sector ([1]) when multiple sectors are stored
-  - ORPP/ORHL: exclude wholesale KBLI 46xxx
-"""
+import argparse, json, re
+from collections import defaultdict
 from pathlib import Path
-import json, re, sys
-import pandas as pd
+from openpyxl import load_workbook
 
-ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "data" / "input"
-OUT = ROOT / "data.json"
 
-MASTER_CANDIDATES = [
-    INPUT / "KBLI_2025_Dashboard_Master_5OR_QA_Corrected_RESTORED302.xlsx",
-    INPUT / "KBLI_2025_Dashboard_Master_5OR_QA_Corrected_RESTORED302.xlsx",
-    INPUT / "KBLI_2025_Dashboard_Master_5OR_REVIEW_REANALYZED_FINAL.xlsx",
-    INPUT / "master.xlsx",
-]
+def norm(value):
+    return re.sub(r"\W+", " ", str(value or "").casefold()).strip()
 
-def clean(v):
-    if pd.isna(v):
-        return None
-    s = str(v).strip()
-    return s or None
 
-def numbered(s):
-    s = clean(s) or ""
-    pairs = re.findall(r"\[\s*(\d+)\s*\]\s*(.*?)(?=\n\s*\[\s*\d+\s*\]\s*|$)", s, flags=re.S)
-    if pairs:
-        return [(int(i), v.strip()) for i, v in pairs if v.strip()]
-    return [(i+1, x.strip()) for i, x in enumerate(re.split(r";|\n", s)) if x.strip()]
+def clean(value):
+    if value is None:
+        return ""
+    return str(value).strip()
 
-def first_sector(s):
-    s = clean(s)
-    if not s:
-        return None
-    pairs = numbered(s)
-    if pairs:
-        return pairs[0][1]
-    return s
 
-def valid_kbli(code):
-    return re.sub(r"\D", "", str(code)) if code is not None else ""
+def rows_by_header(path, sheet_name, header_row=1):
+    wb = load_workbook(path, read_only=True, data_only=True)
+    if sheet_name not in wb.sheetnames:
+        raise ValueError(f"Sheet {sheet_name!r} tidak ditemukan di {path}")
+    ws = wb[sheet_name]
+    headers = [clean(c) for c in next(ws.iter_rows(min_row=header_row, max_row=header_row, values_only=True))]
+    for vals in ws.iter_rows(min_row=header_row + 1, values_only=True):
+        yield {headers[i]: vals[i] for i in range(min(len(headers), len(vals))) if headers[i]}
 
-def wholesale(code, title):
-    c = valid_kbli(code)
-    t = (title or "").lower()
-    return c.startswith("46") or "perdagangan besar" in t
-
-def pick_master():
-    for p in MASTER_CANDIDATES:
-        if p.exists():
-            return p
-    xs = sorted(INPUT.glob("*.xlsx"))
-    if len(xs) == 1:
-        return xs[0]
-    raise FileNotFoundError(
-        "Tidak menemukan master workbook. Upload salah satu workbook master ke data/input/."
-    )
 
 def main():
-    master = pick_master()
-    df = pd.read_excel(master, sheet_name="Dashboard Data", dtype=object)
-    required = [
-        "OR","Nomor KI","Judul KI","Jenis KI","TKT Terverifikasi",
-        "Sektor Utama","Nomor KBLI 2025","Judul KBLI 2025","Justifikasi"
-    ]
-    missing = [c for c in required if c not in df.columns]
-    if missing:
-        raise ValueError(f"Kolom wajib hilang dari {master.name}: {missing}")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("audit_xlsx", help="Workbook audit, sheet Semua Data")
+    ap.add_argument("ki_master_xlsx", help="Workbook master KI, sheet Data KI All")
+    ap.add_argument("-o", "--output", default="data.json")
+    args = ap.parse_args()
 
-    rows = []
-    for _, r in df.iterrows():
-        orv = clean(r["OR"])
-        title = clean(r["Judul KI"])
-        if not orv or not title:
-            continue
+    audit_rows = list(rows_by_header(args.audit_xlsx, "Semua Data", 5))
+    master_rows = list(rows_by_header(args.ki_master_xlsx, "Data KI All", 1))
+    by_title = defaultdict(list)
+    for row in master_rows:
+        title = clean(row.get("judul_hki"))
+        if title:
+            by_title[norm(title)].append(row)
 
-        # TKT/TRL must come from verified TKT only.
-        raw_tkt = clean(r["TKT Terverifikasi"])
+    records = []
+    mapped = ambiguous = 0
+    for row in audit_rows:
+        raw_tkt = row.get("TKT Terverifikasi")
         try:
-            tkt = int(float(raw_tkt)) if raw_tkt is not None else None
-        except Exception:
-            tkt = None
-
-        kc = numbered(r["Nomor KBLI 2025"])
-        kt = dict(numbered(r["Judul KBLI 2025"]))
-        kblis = []
-        for rank, code in kc[:3]:
-            code = valid_kbli(code)
-            if not code:
-                continue
-            title_kbli = kt.get(rank)
-            if orv in {"ORPP", "ORHL"} and wholesale(code, title_kbli):
-                continue
-            kblis.append({"rank": rank, "kode": code, "judul": title_kbli})
-
-        rows.append({
-            "or": orv,
-            "nomor_ki": clean(r["Nomor KI"]),
+            tkt = int(float(raw_tkt))
+        except (TypeError, ValueError):
+            continue
+        title = clean(row.get("Judul atau nama KI"))
+        if not title:
+            continue
+        candidates = by_title.get(norm(title), [])
+        kbli_full = "-"
+        if candidates:
+            # Bila judul muncul lebih dari sekali, pilih kecocokan pertama di Data KI All.
+            kbli_full = clean(candidates[0].get("KBLI 1 digit full")) or "-"
+            if len(candidates) > 1:
+                ambiguous += 1
+        if kbli_full in {"#N/A", "N/A"}:
+            kbli_full = "-"
+        if kbli_full != "-":
+            mapped += 1
+            code, label = kbli_full.split(" - ", 1) if " - " in kbli_full else ("-", kbli_full)
+            kblis = [{"rank": 1, "kode": code, "judul": label}]
+        else:
+            kblis = []
+        records.append({
+            "or": clean(row.get("OR")),
+            "nomor_ki": clean(row.get("Nomor kekayaan intelektual (KI)")),
             "judul_ki": title,
-            "jenis_ki": clean(r["Jenis KI"]),
+            "jenis_ki": clean(row.get("Jenis kekayaan intelektual (KI)")),
             "trl": tkt,
-            "sektor_utama": first_sector(r["Sektor Utama"]),
+            "sektor_utama": kbli_full,
             "kbli": kblis,
-            "justifikasi": clean(r["Justifikasi"]),
+            "justifikasi": "",
+            "trl_6_plus": tkt >= 6,
         })
 
-    # Apply these narrowly scoped, user-confirmed corrections before dashboard output.
-    cloud_seed_title = "KOMPOSISI DAN METODE PEMBUATAN BAHAN PENYEMAIAN AWAN"
-    for row in rows:
-        if (
-            row["or"] == "ORNM"
-            and row["nomor_ki"] == "P00202311480"
-            and (row["judul_ki"] or "").strip().upper().startswith(cloud_seed_title)
-        ):
-            row["nomor_ki"] = "P00202415443"
-
-    # P00202314528 is an exact duplicate in the verification compilation.
-    seen_14528 = set()
-    unique_rows = []
-    for row in rows:
-        if row["or"] == "ORNM" and row["nomor_ki"] == "P00202314528":
-            exact_key = (row["nomor_ki"], row["judul_ki"], row["jenis_ki"], row["trl"])
-            if exact_key in seen_14528:
-                continue
-            seen_14528.add(exact_key)
-        unique_rows.append(row)
-    rows = unique_rows
-
-    # Keep one ORHL record for P00202510394, with verified TKT 6.
-    # Prefer the common EMBRYOGENIK spelling and the row with populated KBLI titles.
-    tkt_10394 = [
-        row for row in rows
-        if row["or"] == "ORHL" and row["nomor_ki"] == "P00202510394"
-    ]
-    if tkt_10394:
-        preferred = max(
-            tkt_10394,
-            key=lambda row: (
-                row.get("trl") == 6,
-                "EMBRYOGENIK" in (row.get("judul_ki") or "").upper(),
-                sum(1 for k in row.get("kbli", []) if k.get("judul")),
-                len(row.get("kbli", [])),
-            ),
-        )
-        preferred["trl"] = 6
-        preferred["judul_ki"] = (
-            "METODE OPTIMASI PROTOKOL REGENERASI KALUS SOMATIK EMBRYOGENIK "
-            "TEBU (Saccharum officinarum L.) DENGAN KOMBINASI SUMBER KARBON "
-            "DAN HORMON PERTUMBUHAN TANAMAN"
-        )
-        rows = [
-            row for row in rows
-            if not (row["or"] == "ORHL" and row["nomor_ki"] == "P00202510394")
-        ]
-        rows.append(preferred)
-
-
-    for row in rows:
-        row["trl_6_plus"] = isinstance(row["trl"], int) and row["trl"] >= 6
-
-    rows.sort(key=lambda x: (x["or"], x["nomor_ki"] or "", x["judul_ki"]))
-
+    records.sort(key=lambda x: (x["or"], x["nomor_ki"], x["judul_ki"]))
     payload = {
         "meta": {
             "dashboard": "KBLI 2025 – KI BRIN",
-            "source_workbook": master.name,
-            "source_sheet": "Dashboard Data",
+            "source_workbook": f"{Path(args.audit_xlsx).name} + {Path(args.ki_master_xlsx).name}",
+            "source_sheet": "Semua Data + Data KI All",
             "trl_source": "TKT Terverifikasi",
-            "sector_rule": "Sektor Utama menggunakan item [1] jika sumber berisi beberapa sektor",
-            "wholesale_rule": "ORPP/ORHL mengecualikan kode 46xxx dan judul Perdagangan Besar",
-            "total_records": len(rows),
-            "trl_6_plus_total": sum(1 for r in rows if r["trl_6_plus"]),
+            "kbli_source_column": "KBLI 1 digit full",
+            "total_records": len(records),
+            "matched_kbli_records": mapped,
+            "unmatched_kbli_records": len(records) - mapped,
+            "ambiguous_title_matches": ambiguous,
+            "trl_6_plus_total": sum(r["trl_6_plus"] for r in records),
         },
-        "records": rows,
+        "records": records,
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Generated {len(rows)} records from {master.name}")
+    Path(args.output).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Tersimpan: {args.output} | {len(records)} TKT | {mapped} KBLI | {len(records)-mapped} belum ditemukan")
 
 if __name__ == "__main__":
     main()
