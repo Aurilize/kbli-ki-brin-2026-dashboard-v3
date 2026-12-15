@@ -111,9 +111,56 @@ def main():
             "justifikasi": clean(r["Justifikasi"]),
         })
 
-    # Do not deduplicate here. The master workbook is the authoritative row-level source.
-    # Some KI legitimately share a placeholder number (e.g. "Sedang proses"),
-    # and some records may carry the same registration number with distinct titles.
+    # Apply these narrowly scoped, user-confirmed corrections before dashboard output.
+    cloud_seed_title = "KOMPOSISI DAN METODE PEMBUATAN BAHAN PENYEMAIAN AWAN"
+    for row in rows:
+        if (
+            row["or"] == "ORNM"
+            and row["nomor_ki"] == "P00202311480"
+            and (row["judul_ki"] or "").strip().upper().startswith(cloud_seed_title)
+        ):
+            row["nomor_ki"] = "P00202415443"
+
+    # P00202314528 is an exact duplicate in the verification compilation.
+    seen_14528 = set()
+    unique_rows = []
+    for row in rows:
+        if row["or"] == "ORNM" and row["nomor_ki"] == "P00202314528":
+            exact_key = (row["nomor_ki"], row["judul_ki"], row["jenis_ki"], row["trl"])
+            if exact_key in seen_14528:
+                continue
+            seen_14528.add(exact_key)
+        unique_rows.append(row)
+    rows = unique_rows
+
+    # Keep one ORHL record for P00202510394, with verified TKT 6.
+    # Prefer the common EMBRYOGENIK spelling and the row with populated KBLI titles.
+    tkt_10394 = [
+        row for row in rows
+        if row["or"] == "ORHL" and row["nomor_ki"] == "P00202510394"
+    ]
+    if tkt_10394:
+        preferred = max(
+            tkt_10394,
+            key=lambda row: (
+                row.get("trl") == 6,
+                "EMBRYOGENIK" in (row.get("judul_ki") or "").upper(),
+                sum(1 for k in row.get("kbli", []) if k.get("judul")),
+                len(row.get("kbli", [])),
+            ),
+        )
+        preferred["trl"] = 6
+        preferred["judul_ki"] = (
+            "METODE OPTIMASI PROTOKOL REGENERASI KALUS SOMATIK EMBRYOGENIK "
+            "TEBU (Saccharum officinarum L.) DENGAN KOMBINASI SUMBER KARBON "
+            "DAN HORMON PERTUMBUHAN TANAMAN"
+        )
+        rows = [
+            row for row in rows
+            if not (row["or"] == "ORHL" and row["nomor_ki"] == "P00202510394")
+        ]
+        rows.append(preferred)
+
 
     for row in rows:
         row["trl_6_plus"] = isinstance(row["trl"], int) and row["trl"] >= 6
