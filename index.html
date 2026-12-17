@@ -44,6 +44,8 @@ main{width:calc(100% - 220px);max-width:1560px;margin:auto;padding:18px 22px 28p
 @media(max-width:720px){#kbli2Chart.expanded .kblirow{grid-template-columns:1fr 58px;gap:5px 8px}#kbli2Chart.expanded .kblilabel{grid-column:1/-1}}
 
 #trlkbli2Chart .kbli2bar .orname{font-weight:400!important}#trlkbli2Chart .kbli2bar .orname b{font-weight:900!important}
+
+.export-tools{display:flex;gap:6px;justify-content:flex-end;margin:0 0 8px;flex-wrap:wrap}.export-tools button{border:1px solid #d7deeb;background:#fff;color:#17315e;border-radius:7px;padding:5px 9px;font-size:11px;font-weight:700;cursor:pointer}.export-tools button:hover{background:#eef4ff}.export-tools button:disabled{opacity:.55;cursor:wait}
 </style>
 </head>
 <body>
@@ -281,6 +283,19 @@ async function init(){
  }catch(e){$("error").style.display="block";$("error").textContent="Gagal memuat data dashboard: "+e.message}
 }
 init();
+
+// Export helpers: capture chart cards as PNG/JPEG; export visible filtered table to XLSX/PDF.
+(function(){
+ const load=(src)=>new Promise((ok,no)=>{if(document.querySelector('script[src="'+src+'"]'))return ok();const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+ const slug=s=>(s||'dashboard').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase().slice(0,60)||'dashboard';
+ function btn(label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){alert('Ekspor gagal: '+e.message)}finally{b.disabled=false}};return b}
+ function initExports(){
+  document.querySelectorAll('.card.panel').forEach((card,i)=>{if(card.dataset.exportReady)return;card.dataset.exportReady='1';const title=card.querySelector('h2,h3,.tag')?.innerText||'section-'+(i+1);const bar=document.createElement('div');bar.className='export-tools';bar.append(btn('PNG',async()=>{await load('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');const c=await html2canvas(card,{backgroundColor:'#ffffff',scale:2,useCORS:true});const a=document.createElement('a');a.download=slug(title)+'.png';a.href=c.toDataURL('image/png');a.click()}),btn('JPEG',async()=>{await load('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');const c=await html2canvas(card,{backgroundColor:'#ffffff',scale:2,useCORS:true});const a=document.createElement('a');a.download=slug(title)+'.jpg';a.href=c.toDataURL('image/jpeg',.92);a.click()}));card.insertBefore(bar,card.firstChild);
+   const table=card.querySelector('table');if(table){bar.append(btn('Excel',async()=>{await load('https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js');const wb=XLSX.utils.table_to_book(table,{sheet:'Data'});XLSX.writeFile(wb,slug(title)+'.xlsx')}),btn('PDF',async()=>{await load('https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js');await html2pdf().set({margin:8,filename:slug(title)+'.pdf',image:{type:'jpeg',quality:.95},html2canvas:{scale:2},jsPDF:{unit:'mm',format:'a4',orientation:'landscape'}}).from(table).save()}))}
+  });
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initExports);else initExports();new MutationObserver(initExports).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>
