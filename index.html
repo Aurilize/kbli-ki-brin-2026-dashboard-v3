@@ -184,9 +184,10 @@ function renderOR(a){
    $("orChart").innerHTML='<div class="or-pie-empty">Tidak ada KI dengan TKT ≥ 6 sesuai filter.</div>';
    return;
  }
- let cur=0;const parts=[];
- vals.forEach((v,i)=>{const p=v[1]/denom*100;parts.push(`${colors[i]} ${cur}% ${cur+p}%`);cur+=p});
- $("orPie").style.background=`conic-gradient(${parts.join(",")})`;
+ let angle=-Math.PI/2;const wedges=[];
+ vals.forEach((v,i)=>{const next=angle+v[1]/denom*Math.PI*2,x1=125+120*Math.cos(angle),y1=125+120*Math.sin(angle),x2=125+120*Math.cos(next),y2=125+120*Math.sin(next),large=(next-angle)>Math.PI?1:0;wedges.push(`<path d="M125 125 L${x1.toFixed(3)} ${y1.toFixed(3)} A120 120 0 ${large} 1 ${x2.toFixed(3)} ${y2.toFixed(3)} Z" fill="${colors[i]}"><title>${v[0]} — ${v[1]} KI (${pct(v[1],denom)})</title></path>`);angle=next});
+ $("orPie").style.background="none";
+ $("orPie").innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 250 250" role="img" aria-label="Sebaran OR pemilik KI dengan TKT 6 ke atas">${wedges.join("")}</svg>`;
  $("orPie").title=`Total KI TKT ≥ 6: ${denom}`;
  $("orChart").innerHTML=vals.map((v,i)=>`<div class="legendrow"><span class="sw" style="background:${colors[i]}"></span><span>${v[0]}</span><b>${v[1]}</b><small>${pct(v[1],denom)}</small></div>`).join("")+`<div class="totalbar"><span>Total KI dengan TKT ≥ 6</span><b>${denom}</b></div>`;
  const tip=document.getElementById("summaryTooltip")||(()=>{const t=document.createElement("div");t.id="summaryTooltip";t.className="tooltip";document.body.appendChild(t);return t;})();
