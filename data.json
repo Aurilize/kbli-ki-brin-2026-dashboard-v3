@@ -1,14 +1,14 @@
 {
   "meta": {
     "dashboard": "KBLI 2025 – KI BRIN",
-    "source_workbook": "Audit_TKT_KI_BRIN_revisi.xlsx + KI BRIN_07102026 (4).xlsx",
-    "source_sheet": "Semua Data + Data KI All",
+    "source_workbook": "Kompilasi_TKT_347_dengan_KBLI (1).xlsx",
+    "source_sheet": "Semua Data 347",
     "trl_source": "TKT Terverifikasi",
+    "sector_source_column": "Sektor Utama",
     "kbli_source_column": "KBLI 1 digit full",
     "total_records": 347,
     "matched_kbli_records": 298,
     "unmatched_kbli_records": 49,
-    "ambiguous_title_matches": 1,
     "trl_6_plus_total": 70
   },
   "records": [
@@ -29,12 +29,12 @@
       "judul_ki": "FungiScannerID: Sistem Identifikasi Genus Jamur Real-Time Berbasis Android dan TensorFlow Lite",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -57,12 +57,12 @@
       "judul_ki": "Lampu Pelampung Suar Pintar",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -74,12 +74,12 @@
       "judul_ki": "Dataset Citra Perilaku Pengemudi Kendaraan Roda Empat",
       "jenis_ki": "Hak Cipta",
       "trl": 2,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -91,12 +91,12 @@
       "judul_ki": "Aplikasi Mobile SONIKApp berbasis Android untuk Pencarian Lokasi SPKLU",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -108,12 +108,12 @@
       "judul_ki": "Dataset Citra Kendaraan Berdasar Klasifikasi Tarif Tol Indonesia",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -125,12 +125,12 @@
       "judul_ki": "Bangkit-TS (Pembangkit Teks Berbasis Sinonim untuk Pembelajaran CNN dan LSTM)",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -142,12 +142,12 @@
       "judul_ki": "Program Segmentasi Citra Kapang Aspergillus, Trichoderma dan Cladosporium dengan Adaptive Thresholding, Otsu Thresholding dan K-Means Clustering",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -159,12 +159,12 @@
       "judul_ki": "SecureHi",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -176,12 +176,12 @@
       "judul_ki": "Simulator OBU (Ocean Bottom Unit) Untuk Pengujian Fungsi Sistem Pendeteksi Tsunami Ina-Buoy",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -193,12 +193,12 @@
       "judul_ki": "Fungus: Aplikasi Klasifikasi 5 Genus Kapang Jamur",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -210,12 +210,12 @@
       "judul_ki": "InaCOVED (Indonesian Corpus For COVID-19 Event Detection) On Online News",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -227,12 +227,12 @@
       "judul_ki": "Sistem Database Mask Image Untuk Dataset Segmentasi Citra Mikroorganisme Kapang",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -244,12 +244,12 @@
       "judul_ki": "FaCoSwap: Aplikasi Penukar Komponen Wajah",
       "jenis_ki": "Hak Cipta",
       "trl": 7,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -261,12 +261,12 @@
       "judul_ki": "Sistem Monitoring InaCBT",
       "jenis_ki": "Hak Cipta",
       "trl": 9,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -278,12 +278,12 @@
       "judul_ki": "MikSec-Auto: Automasi Pengamanan Router MikroTik Berbasis IaC",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -306,12 +306,12 @@
       "judul_ki": "Aplikasi Tews Mobile Sebagai Setting Parameter Dan Monitoring Inabuoy Menggunakan Komunikasi Bluetooth Low Energy",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -323,12 +323,12 @@
       "judul_ki": "AViRSinami",
       "jenis_ki": "Hak Cipta",
       "trl": 7,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -340,12 +340,12 @@
       "judul_ki": "Indonesian News Aggregator (INA)",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -357,12 +357,12 @@
       "judul_ki": "AR-Deni: Aplikasi Interaktif Berbasis Mobile Dengan Teknologi Augmented Reality (AR) Dan Retrieval-augmented Generation (RAG) Untuk Pembelajaran Topik Pembangkit Listrik Tenaga Nuklir Di Indonesia",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -374,12 +374,12 @@
       "judul_ki": "SecureFile",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -391,12 +391,12 @@
       "judul_ki": "Aplikasi AUDIT TOOLS LATIK",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -408,12 +408,12 @@
       "judul_ki": "DCPC: Drug Candidates for the Prevention Of COVID-19",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -425,12 +425,12 @@
       "judul_ki": "AVU-Net: Program Segmentasi Citra Fungi Mikroskopis dengan Metode Attention VGG19 U-Net",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -442,12 +442,12 @@
       "judul_ki": "Aset Game 2D/3D Indonesia Timur",
       "jenis_ki": "Hak Cipta",
       "trl": 7,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -459,12 +459,12 @@
       "judul_ki": "Sistem Big Data Bahasa dan Sastra Lisan Perbatasan (BAHASAN)",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -476,12 +476,12 @@
       "judul_ki": "Aset Game 2D/3D Indonesia Timur Seri 2",
       "jenis_ki": "Hak Cipta",
       "trl": 8,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -493,12 +493,12 @@
       "judul_ki": "Mush Trace - Aplikasi rantai pasokan pangan dan pertanian dengan berbasis Smart Contracts Blockchain dan Integrasi Internet of Things (IoT)",
       "jenis_ki": "Hak Cipta",
       "trl": 5,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -521,12 +521,12 @@
       "judul_ki": "Kalponik (Kalkulator Nutrisi Hidroponik) Digital kalkulator untuk penghitungan pupuk hidroponik AB Mix berdasarkan nilai N-total yang berbasis aplikasi Android",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -538,12 +538,12 @@
       "judul_ki": "AUDITIN: Aplikasi Penilaian Keamanan Informasi Berdasarkan ISO 27001",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -555,12 +555,12 @@
       "judul_ki": "D-Sentinel",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -572,12 +572,12 @@
       "judul_ki": "Program Segmentasi Lapang Paru Berdasarkan  Citra Chest X-Ray Menggunakan Metode U-Net",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -589,12 +589,12 @@
       "judul_ki": "InaCOVED (Indonesian Corpus for COVID-19 Event Detection) on Online News 2.0",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -606,12 +606,12 @@
       "judul_ki": "RekomendasiMenu: Aplikasi Rekomendasi Menu Makanan Sesuai Kebutuhan Nutrisi Masyarakat Indonesia",
       "jenis_ki": "Hak Cipta",
       "trl": 2,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -623,12 +623,12 @@
       "judul_ki": "Sistem Informasi Antisipasi Penyebaran Penyakit (SIAPP)",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -640,12 +640,12 @@
       "judul_ki": "CIPALI DATASET",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -657,12 +657,12 @@
       "judul_ki": "Aplikasi  Berbasis Website untuk Pengelolaan Database Metabolit Ikan",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -674,12 +674,12 @@
       "judul_ki": "RAGLab v1.0",
       "jenis_ki": "Hak Cipta",
       "trl": 5,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -702,12 +702,12 @@
       "judul_ki": "DXG-Boost Tedate",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -719,12 +719,12 @@
       "judul_ki": "PELACAK BERDAYA RENDAH BERBASIS GPS DAN POLA KOMUNIKASINYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "D - PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN",
+      "sektor_utama": "Industri Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "D",
-          "judul": "PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -736,12 +736,12 @@
       "judul_ki": "PENGUAT SINYAL AUTOMATIC IDENTIFICATION SYSTEM (AIS) MENGGUNAKAN ANTENA YAGI DAN LOW NOISE AMPLIFIER (LNA)",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Telekomunikasi Maritim",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -753,12 +753,12 @@
       "judul_ki": "PERANGKAT SIMULASI DATA TEKANAN AIR LAUT UNTUK PENGUJIAN SISTEM OCEAN BOTTOM UNIT PADA SISTEM DETEKSI DINI TSUNAMI BERBASIS BOTTOM PRESSURE RECORDER",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -770,12 +770,12 @@
       "judul_ki": "Perangkat Pemantau Kondisi Buoy Navigasi Pelayaran Dengan Sensor  Pemantau Intensitas Cahaya Lampu Suar",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -787,12 +787,12 @@
       "judul_ki": "ALAT DAN METODE PENGUKUR GAYA TOLAK MAGNETIS PADA PEMANEN ENERGI LISTRIK BERBASIS PUTARAN DENGAN TRANSDUSER PIEZOELEKTRIK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -804,12 +804,12 @@
       "judul_ki": "METODE UNTUK MENGUKUR INDEKS KUALITAS AIR SECARA OTOMATIS",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -832,12 +832,12 @@
       "judul_ki": "SISTEM DAN METODE BERBASIS BLOCKCHAIN UNTUK PEMESANAN, PEMBAYARAN, KENDALI JARAK JAUH, DAN VERIFIKASI FLEKSIBEL PADA KENDARAAN SEWA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -849,12 +849,12 @@
       "judul_ki": "METODE IDENTIFIKASI LINGKARAN PORI KAYU PADA CITRA MAKROSKOPIK MENGGUNAKAN ALGORITMA KONTUR",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -866,12 +866,12 @@
       "judul_ki": "METODE UNTUK MEMPREDIKSI POTENSI AGLOMERASI TERMAL PADA UNIT PEMBANGKIT BERBASIS BOILER CIRCULATING FLUIDIZED BED (CFB)",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -883,12 +883,12 @@
       "judul_ki": "METODE DETEKSI TUBERKULOSIS DAN TINGKAT KERUSAKAN PARU BERDASARKAN CXR (CHEST X-RAY) MENGGUNAKAN INTELLIIGENT COMPUTER VISION",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -900,12 +900,12 @@
       "judul_ki": "METODE LOKALISASI REAL-TIME KENDARAAN OTONOM BERBASIS FUSI MULTI SENSOR DAN PENANDA VISUAL",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -917,12 +917,12 @@
       "judul_ki": "CASING PORTABEL UNTUK ALAT PEMINDAI DAUN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -934,12 +934,12 @@
       "judul_ki": "Hydrolysis Test Suite Monitoring and Control Application",
       "jenis_ki": "Hak Cipta",
       "trl": 5,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -951,12 +951,12 @@
       "judul_ki": "PERANGKAT GENGGAM PENGENDALI MEJA UJI TRANSFER DAYA NIRKABEL",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -968,12 +968,12 @@
       "judul_ki": "Desain Alat Pengangkut Tanaman Sorgum",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -985,12 +985,12 @@
       "judul_ki": "Bentuk Kepala Kereta Api Cepat",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Alat Transportasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1002,12 +1002,12 @@
       "judul_ki": "REAKTOR BESI TEREDUKSI LANGSUNG MEMANFAATKAN GASIFIKASI BIOMASSA",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1019,12 +1019,12 @@
       "judul_ki": "Dinding Penghalang Bising Tipe Balok Berulang",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "F - KONSTRUKSI",
+      "sektor_utama": "Industri Konstruksi & Infrastruktur",
       "kbli": [
         {
           "rank": 1,
-          "kode": "F",
-          "judul": "KONSTRUKSI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1036,12 +1036,12 @@
       "judul_ki": "Reaktor Hidrolisis Produksi Hidrogen berbasis Metode Difusi Bertekanan",
       "jenis_ki": "Desain Industri",
       "trl": 5,
-      "sektor_utama": "D - PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN",
+      "sektor_utama": "Industri Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "D",
-          "judul": "PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1064,12 +1064,12 @@
       "judul_ki": "Dataset Pengelasan FCAW Pada Baja KI Grade A untuk Konstruksi Kapal dan Struktur Kelautan",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1081,12 +1081,12 @@
       "judul_ki": "Production Engineering Kapal Mini LNG 36 TEU’s",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1098,12 +1098,12 @@
       "judul_ki": "PERANGKAT LUNAK PLC & SCADA UNTUK SISTEM PEMANTAUAN FASILITAS OLI BEKAS",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1115,12 +1115,12 @@
       "judul_ki": "Dataset Ketidakseimbangan Massa Pada Mesin Berputar Dengan Variasi Kecepatan Mesin",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1132,12 +1132,12 @@
       "judul_ki": "AHP Priority (Aplikasi Komputasi Analytical Hierarchy Process (AHP) untuk Penentuan Prioritas Alternatif)",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1149,12 +1149,12 @@
       "judul_ki": "Formulasi Pelapis Antifouling Multikomponen untuk Aplikasi Maritim Tropis Indonesia",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1166,12 +1166,12 @@
       "judul_ki": "Data Standardisasi Konstruksi Lapisan Laminasi Lambung Kapal Berbahan Fiberglass Ukuran 8-20 Meter",
       "jenis_ki": "Hak Cipta",
       "trl": 8,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1183,12 +1183,12 @@
       "judul_ki": "SISTEM KONTROL DAN MONITORING REAKTOR PIROLISIS TIPE AUGER",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1200,12 +1200,12 @@
       "judul_ki": "Dataset Pengujian Rear Underrun Protection Menggunakan Standard UNECE R58",
       "jenis_ki": "Lainnya",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1217,12 +1217,12 @@
       "judul_ki": "TernakGrid (Smart Eartag IoT for Smart Livestock Village (SLV– Microgrid))",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1234,12 +1234,12 @@
       "judul_ki": "Wahana Apung Katamaran Pesawat Terbang Displasmen 7.000 kg 98X0",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pesawat Terbang",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1251,12 +1251,12 @@
       "judul_ki": "Sistem Pendorong Untuk Penyelam di Air",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Peralatan Bawah Air",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1268,12 +1268,12 @@
       "judul_ki": "SISTEM DAN METODE MITIGASI HIDROMETEOROLOGI AIR LAUT TERINTEGRASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "F - KONSTRUKSI",
+      "sektor_utama": "Meteorologi dan Mitigasi Bencana",
       "kbli": [
         {
           "rank": 1,
-          "kode": "F",
-          "judul": "KONSTRUKSI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1285,12 +1285,12 @@
       "judul_ki": "Kapal Sungai Pengangkut Timbulan Sampah",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Perkapalan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1302,12 +1302,12 @@
       "judul_ki": "Propeler Kapal Dengan Bentuk Foil Ogival  Yang Dimodifikasi Rasio Cambernya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1319,12 +1319,12 @@
       "judul_ki": "Sistem Kontrol Gerakan Kapal Dengan Menggunakan  Machine Learning",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1336,12 +1336,12 @@
       "judul_ki": "Alat dan Metode Pengontrol Motor Listrik Tipe DC untuk Kemudi Berdaya Elektro-Hidrolik",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Pengujian Lingkungan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1353,12 +1353,12 @@
       "judul_ki": "PONTON LEPAS SAMBUNG SEBAGAI LANDASAN EKSKAVATOR",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1370,12 +1370,12 @@
       "judul_ki": "SISTEM PELUMASAN UDARA BERTEKANAN UNTUK KAPAL BERBENTUK SURFACE EFFECT PLANING HULL",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin dan Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1387,12 +1387,12 @@
       "judul_ki": "ALAT DAN METODE PENGURANGAN RIAK ARUS PADA PENGONTROL MOTOR BRUSHLESS DIRECT CURRENT (BLDC)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1404,12 +1404,12 @@
       "judul_ki": "Modul Pijakan Kaki Piezoelektrik Penghasil Energi Listrik",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1421,12 +1421,12 @@
       "judul_ki": "KAPAL PENANGKAP RAJUNGAN DENGAN PENGGERAK ELEKTRIK DAN LAYAR",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Perkapalan & Teknologi Kapal Perikanan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1438,12 +1438,12 @@
       "judul_ki": "DESAIN KAPAL PATROLI CEPAT 38 METER DENGAN BENTUK LAMBUNG DAN PENGATUR STABILITAS UNTUK MENINGKATKAN EFISIENSI OPERASIONAL",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1455,12 +1455,12 @@
       "judul_ki": "METODE KALIBRASI VOLUMETRIK PERBANDINGAN LANGSUNG DENGAN STANDAR TANGKI PROVER, MENGGUNAKAN POMPA SEBAGAI PEMINDAH CAIRAN",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1472,12 +1472,12 @@
       "judul_ki": "Metode Produksi Modular Kapal Mini Lng 36 Teu’s",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "Q - PENDIDIKAN",
+      "sektor_utama": "Jasa Teknik & Rekayasa",
       "kbli": [
         {
           "rank": 1,
-          "kode": "Q",
-          "judul": "PENDIDIKAN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1489,12 +1489,12 @@
       "judul_ki": "PROSES TOREFAKSI TANDAN KOSONG KELAPA SAWIT DENGAN PRE-TREATMENT MENGGUNAKAN LARUTAN HIDROGEN PEROKSIDA (H2O2) DAN AIR DEMINERALISASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Energi Biomassa",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1506,12 +1506,12 @@
       "judul_ki": "KOMPOSISI MIKROBA-NUTRISI UNTUK PENINGKATAN EFISIENSI PENGOLAHAN AIR LIMBAH SISTEM LUMPUR AKTIF DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "E - PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI",
+      "sektor_utama": "Lingkungan/Air Limbah",
       "kbli": [
         {
           "rank": 1,
-          "kode": "E",
-          "judul": "PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1523,12 +1523,12 @@
       "judul_ki": "SISTEM PENGUKURAN KEKUATAN DAN GERAKAN PERENANG SECARA NIRKABEL",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1540,12 +1540,12 @@
       "judul_ki": "Proses Pembuatan Silika Mesopori dari Abu Sekam Padi Menggunakan Metode Sol-Gel dengan Surfaktan Polietilen Glikol Sebagai Cetakan Pori dan Produk yang Dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1557,12 +1557,12 @@
       "judul_ki": "Wahana Apung Pesawat Terbang Berbahan Komposit dengan Lapisan Quasi-Isotropik",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1574,12 +1574,12 @@
       "judul_ki": "METODE PENGUKURAN LAJU ALIRAN GAS PADA FLOWMETER FILM SABUN DENGAN PEMANTAUAN VISUAL DATA WAKTU DAN BATAS VOLUME MELALUI INTEGRASI CERMIN OPTIK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1591,12 +1591,12 @@
       "judul_ki": "LAMBUNG KAPAL PENUMPANG JENIS KATAMARAN UNTUK PERAIRAN TERBATAS DAN TERBUKA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1619,12 +1619,12 @@
       "judul_ki": "PENAMPUNG AIR HUJAN YANG DILENGKAPI DENGAN PENGURAS OTOMATIS UNTUK MEMPERCEPAT PENGURASAN",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1636,12 +1636,12 @@
       "judul_ki": "SOLVEN ORGANIK OPTIMUM UNTUK EKSTRAKSI ASPAL BUTON",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1653,12 +1653,12 @@
       "judul_ki": "Alat Bantu Dudukan Spesimen Perisai Kolong Belakang untuk Pengukuran Beban Statik",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1670,12 +1670,12 @@
       "judul_ki": "KOMPOSISI PUPUK KOMPOSIT BERBASIS TALUS GRACILARIA BEBAS GETAH DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1687,12 +1687,12 @@
       "judul_ki": "Komposisi dan Proses Pembuatan Sol Karet Cetak Padat Menggunakan Komposit Biosilika Abu Kelapa Sawit dan Silika Sintetis serta Pengkompatibel untuk Outsole Sepatu Harian",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1704,12 +1704,12 @@
       "judul_ki": "FORMULASI EDIBLE COATING BERBASIS HIDROKOLOID DAN APLIKASINYA UNTUK MENINGKATKAN STABILITAS FISIKOKIMIA BAWANG MERAH IRIS KERING",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1721,12 +1721,12 @@
       "judul_ki": "Tungku Pirolisis Ulir Pita Tanpa Sumbu",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1738,12 +1738,12 @@
       "judul_ki": "Metode Peningkatan Kualitas Bioarang dari Limbah Bonggol Jagung dan Produk yang Dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "D - PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN",
+      "sektor_utama": "Industri Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "D",
-          "judul": "PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1755,12 +1755,12 @@
       "judul_ki": "METODE PENINGKATAN KUALITAS MINYAK TANAH DARI SAMPAH PLASTIK MENJADI BAHAN BAKAR PENERBANGAN MELALUI ALKILASI KATALITIK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1772,12 +1772,12 @@
       "judul_ki": "SARINGAN PASIR RUMAHAN UNTUK MENGHASILKAN AIR MINUM",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "E - PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "E",
-          "judul": "PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1789,12 +1789,12 @@
       "judul_ki": "KEPING PIRINGAN MULSA TANAMAN SAWIT BERBAHAN TANDAN KOSONG KELAPA SAWIT (TKKS)",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik & Kemasan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1806,12 +1806,12 @@
       "judul_ki": "PROSES PEMBUATAN MATERIAL SUPERPARAMAGNETIK NEODIMIUM FERIT TERMODIFIKASI rGO DAN TiO2",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1834,12 +1834,12 @@
       "judul_ki": "METODE DESULFURISASI OKSIDATIF ULTRASONIK SEMI-KONTINU UNTUK PENINGKATAN KUALITAS MINYAK HASIL PIROLISIS LIMBAH BAN BEKAS",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "D - PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN",
+      "sektor_utama": "Industri Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "D",
-          "judul": "PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1851,12 +1851,12 @@
       "judul_ki": "ALAT KOLEKTOR DATA TERPUSAT SIKLUS PENGISIAN DAYA UNTUK PREDIKSI SISA MASA MANFAAT BATERAI",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Peralatan Listrik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1868,12 +1868,12 @@
       "judul_ki": "Metode Remediasi Tanah Tercemar Minyak Mentah Dengan Teknik Dispersif Desorpsi Termal",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "E - PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "E",
-          "judul": "PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1885,12 +1885,12 @@
       "judul_ki": "Metode Penyerapan Merkuri (Hg2+) Dalam Air Menggunakan Bioadsorben Rumput Laut",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "E - PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "E",
-          "judul": "PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1902,12 +1902,12 @@
       "judul_ki": "Metode Pembuatan Material Zeolit Termodifikasi Aluminium Untuk Teknologi Capping Sedimen",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1919,12 +1919,12 @@
       "judul_ki": "KOMPOSTER AEROBIK SKALA BESAR",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1936,12 +1936,12 @@
       "judul_ki": "PROSES PEMBUATAN ELEKTRODA BERBASIS CARBON QUANTUM DOTS (CQD) LIMBAH KULIT NANAS SEBAGAI NANO-SENSOR UNTUK DETEKSI POLUTAN DALAM AIR",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -1953,12 +1953,12 @@
       "judul_ki": "Alat Sensor dan Monitoring Serangga",
       "jenis_ki": "Desain Industri",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2025,12 +2025,12 @@
       "judul_ki": "Proses Pembuatan Partikel Mirip Virus L1 Virus Human Papilloma Tipe 52 Sebagai Bahan Baku Vaksin Profilaktik Menggunakan Inang Hansenula Polymorpha",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2042,12 +2042,12 @@
       "judul_ki": "Formulasi dan Proses Pembuatan Kukis (Cookuker) untuk Burung Kakatua Koki (Cacatua galerita)",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pakan Satwa",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2081,12 +2081,12 @@
       "judul_ki": "Kit Bioassay Untuk Uji In Vitro Inhibisi Protease Sarscov2 Sebagai Alat Skrining Obat Anti Covid19",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2120,12 +2120,12 @@
       "judul_ki": "KIT DETEKSI DAN IDENTIFIKASI DNA BABI DAN SAPI PADA SATU TABUNG TUNGGAL BERBASIS SYBR GREEN I qPCR",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Jasa Arsitektur dan Rekayasa",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2137,12 +2137,12 @@
       "judul_ki": "Formulasi Biostimulan Berbasis Konsorsium Bakteri Pemacu Tumbuh Untuk Efisiensi Hara  Tanaman Bawang Merah Dan Proses Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Biostimulan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2154,12 +2154,12 @@
       "judul_ki": "SEDIAAN PEWARNA NATURAL BERBASIS FIKOERITRIN DARI RUMPUT LAUT MERAH (Halymenia durvillei) BESERTA FORMULASI PRODUKNYA UNTUK BIBIR",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kosmetik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2171,12 +2171,12 @@
       "judul_ki": "Produksi Dan Imobilisasi Enzim Selulase Dari Pseudozyma rugulosa Inacc Y335 Sebagai Produk Biokatalis Untuk Sintesis Bioetanol",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Enzim & Biokatalis",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2188,12 +2188,12 @@
       "judul_ki": "METODE PERBANYAKAN TANAMAN ANDALIMAN (Zanthoxylum acanthopodium)",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "A - PERTANIAN, KEHUTANAN, DAN PERIKANAN",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "A",
-          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2205,12 +2205,12 @@
       "judul_ki": "Formulasi Pupuk Organik Hayati Cair berbasis Rizobakteri Multifungsi Untuk Meningkatkan Kesehatan Tanah dan Produktivitas Tanaman Bawang dan Proses Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2222,12 +2222,12 @@
       "judul_ki": "FORMULASI BIO-SEED COATING MENGGUNAKAN JAMUR Trichoderma asperellum SEBAGAI PELAPIS BENIH CABAI MERAH (Capsicum annum L) DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2239,12 +2239,12 @@
       "judul_ki": "KOMPOSISI PUPUK HAYATI UNTUK MENINGKATKAN PRODUKTIVITAS PADI DI LAHAN SAWAH TERPAPAR KERING DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "A - PERTANIAN, KEHUTANAN, DAN PERIKANAN",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
-          "kode": "A",
-          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2267,12 +2267,12 @@
       "judul_ki": "PROSES PEMBUATAN BIOAGEN FOTOSINTESIS DENGAN BAHAN AKTIF KONSORSIUM BAKTERI DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "A - PERTANIAN, KEHUTANAN, DAN PERIKANAN",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
-          "kode": "A",
-          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2295,12 +2295,12 @@
       "judul_ki": "Kaset Ekspresi untuk Pustaka Plasmid Rekombinan yang Mengekspresikan Gen Penyandi Kitinase dari Sorgum Manis (Sorghum bicolor L. Moench) Aksesi Nusa Tenggara Timur",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2312,12 +2312,12 @@
       "judul_ki": "Kaset Ekspresi untuk Pustaka Plasmid Rekombinan yang Mengekspresikan Gen Penyandi Protein Reseptor PcLYM2-1 dari Tanaman Populus x canescens",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2329,12 +2329,12 @@
       "judul_ki": "Kaset Ekspresi Gen Penyandi Kitinase dari Sorgum (Sorghum bicolor (L.) Moench) Indonesia Aksesi Kempul",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2357,12 +2357,12 @@
       "judul_ki": "Komposisi dan Proses Penghilangan Gum Serat Rami Menggunakan Gas Ozon, Xilanase dan Pektinase",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik & Kemasan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2374,12 +2374,12 @@
       "judul_ki": "MEDIUM LOKAL UNTUK ARKEA HALOFILIK BERBASIS  HIDROLISAT PROTEIN IKAN DAN GARAM KROSOK SERTA  METODA APLIKASINYA UNTUK OPTIMALISASI PRODUKSI  GARAM",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2391,12 +2391,12 @@
       "judul_ki": "Komposisi Teh Celup Buah Kayu Ules (Helicteres Isora L.), Jahe (Zingiber Officinale), Dan Daun Stevia (Stevia Rebaundiana)",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Minuman Herbal & Pangan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2408,12 +2408,12 @@
       "judul_ki": "Metode Analisis Kandungan GABA (Gamma-Aminobutyric Acid) Pada Beras Berpigmen",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Beras & Pangan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2425,12 +2425,12 @@
       "judul_ki": "Metode Hibernasi Buatan Telur Ulat Sutra Bombyx mori L.",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "A - PERTANIAN, KEHUTANAN, DAN PERIKANAN",
+      "sektor_utama": "Industri Persuteraan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "A",
-          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2442,12 +2442,12 @@
       "judul_ki": "Dataset Dokumentasi Bahasa Kowiai di Kampung Namatota, Distrik Kaimana, Papua Barat",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2459,12 +2459,12 @@
       "judul_ki": "Dataset Tradisi dan Budaya Material Keagamaan di Indonesia",
       "jenis_ki": "Lainnya",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2476,12 +2476,12 @@
       "judul_ki": "TIMBANGAN MEKANIK TAKTIL DENGAN SKALA BRAILLE DAN SENSOR DIGITAL",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2493,12 +2493,12 @@
       "judul_ki": "Rowosari Tumata: Model Keteraturan Penataan Bantaran Banjir Berbasis Kuantifikasi Risiko Bencana Hidrometeorologi",
       "jenis_ki": "Hak Cipta",
       "trl": 2,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2510,12 +2510,12 @@
       "judul_ki": "PROSES PEMBUATAN MEDIA SIMPAN MIKROBA BERBASIS ZEOLIT – BENTONIT DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2527,12 +2527,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN MORTAR GEOPOLIMER DENGAN SUBSTITUSI LIMBAH KERAMIK SERTA PENGAPLIKASIANNYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2544,12 +2544,12 @@
       "judul_ki": "FORMULASI DAN PROSES PEMBUATAN SEMEN SUPERKONDUKTIF PADA PENTANAHAN (EARTHING) DALAM PROTEKSI PETIR SERTA PENGAPLIKASIANNYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2561,12 +2561,12 @@
       "judul_ki": "ALAT UJI PERMEABILITAS SAMPEL TANAH  TEKNIK FALLING HEAD",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2578,12 +2578,12 @@
       "judul_ki": "METODE PENYIAPAN BAHAN BAKU DARI LIMBAH SISA PENAMBANGAN TIMAH DALAM PEMBUATAN PRODUK KERAMIK SILIKAT",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2595,12 +2595,12 @@
       "judul_ki": "KOMPOSISI SUAR PENYEMAI AWAN HIGROSKOPIS UNTUK MODIFIKASI CUACA DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2612,12 +2612,12 @@
       "judul_ki": "Komposisi Larutan Higroskopis Natrium Klorida dan Metanol  sebagai Bahan Semai Awan untuk Teknologi Modifikasi Cuaca",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2629,12 +2629,12 @@
       "judul_ki": "Metode Pemurnian pasir zirkon dari sisa hasil pengolahan emas placer menggunakan kombinasi sluice box, meja goyang dan pemisah magnetik",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2657,12 +2657,12 @@
       "judul_ki": "PROSES PRODUKSI NITROBENZENA SEBAGAI BAHAN KIMIA ANTARA PRODUKSI PARASETAMOL",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2674,12 +2674,12 @@
       "judul_ki": "PROSES PRODUKSI SENG OKSIDA (ZnO) DENGAN BAHAN BAKU HASIL SAMPING SINTESIS FENIL HIDROKSIL AMIN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2691,12 +2691,12 @@
       "judul_ki": "FORMULA DAN METODE PEMBUATAN FITOESTROGEN DARI CAMPURAN EKSTRAK BIJI KLABET (Trigonella foenum-graecum L.), RIMPANG KUNYIT (Curcuma domestica Val.) DAN HERBA SAMBANG COLOK (Aerva sanguinolenta L.) UNTUK MEMPERLANCAR MENSTRUASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Farmasi/Bioproduk",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2708,12 +2708,12 @@
       "judul_ki": "ETOSOM DARI BUAH LEUNCA (Solanum nigrum L.) UNTUK BAHAN BAKU KOSMETIK ANTIAGING",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2736,12 +2736,12 @@
       "judul_ki": "METODE PEMBUATAN KOMPOSIT EPOKSI RINGAN-KUAT BERBASIS SERAT KENAF TERFUNGSIONALISASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2764,12 +2764,12 @@
       "judul_ki": "BMPT Logger (Ball Mill Pressure – Temperature Logger)",
       "jenis_ki": "Hak Cipta",
       "trl": 5,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2781,12 +2781,12 @@
       "judul_ki": "METODA DAN ALAT IRADIASI FOTON UNTUK PENGENDALIAN JAMUR DAN MIKROORGANISME PARASIT PADA TANAMAN",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Material Karbon/Baterai",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2798,12 +2798,12 @@
       "judul_ki": "ALAT PENCACAH DAN PENCUCI SAMPAH PLASTIK KEMASAN MULTI LAPIS TERINTEGRASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin dan Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2826,12 +2826,12 @@
       "judul_ki": "FORMULASI DAN METODE PEMBUATAN KOMPOSIT KAYU PLASTIK DARI LIMBAH KEMASAN PLASTIK MULTI LAPIS",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2843,12 +2843,12 @@
       "judul_ki": "METODE PEMBUATAN MIKROPARTIKEL HIGROSKOPIS BAHAN SEMAI AWAN",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Bahan Kimia Khusus",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2860,12 +2860,12 @@
       "judul_ki": "KOMPOSISI LEMBARAN BIOKOMPOSIT MULSA TAHAN PAPARAN SINAR ULTRAVIOLET BERBAHAN LOW DENSITY POLY-ETHYLENE, DAN SERBUK SABUT KELAPA SERTA PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik dan Pertanian",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2877,12 +2877,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN PAVING BLOCK DARI LIMBAH KEMASAN PLASTIK MULTILAPIS DAN LIMBAH KANTONG KRESEK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik dan Bahan Bangunan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2894,12 +2894,12 @@
       "judul_ki": "PROSES PEMBUATAN BETON DENGAN PENGISI HIDROGEL DARI SERAT ALAM DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2911,12 +2911,12 @@
       "judul_ki": "METODE CETAK PRODUK POLIURETAN DENGAN MENGGUNAKAN WADAH BERLAPIS FILM POLIPROPILEN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2928,12 +2928,12 @@
       "judul_ki": "PROSES PEMBUATAN, PENGGUNAAN, DAN KARAKTER ASAP CAIR DARI KULIT ROTAN UNTUK PENGAWETAN ROTAN",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kayu & Furnitur",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2945,12 +2945,12 @@
       "judul_ki": "ALAT UJI PELAPIS ANTIFOULING",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2962,12 +2962,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN FILAMEN PENCETAKAN TIGA DIMENSI DARI BIOKOMPOSIT POLIKAPROLAKTON DAN SODIUM ALGINAT TERMOPLASTIS",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2979,12 +2979,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN KOMPOSIT EPOKSI SYNTACTIC FOAM SEBAGAI PELAMPUNG LAUT DALAM",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -2996,12 +2996,12 @@
       "judul_ki": "BIOKOMPOSIT BERBAHAN HIGH DENSITY POLY ETHYLENE, RUMPUT LAUT HIJAU (Caulerpa lentillifera), DAN POLYETHYLENE-GRAFTED-MALEIC ANHYDRIDE UNTUK BAHAN KEMASAN KAKU (RIGID)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Karet dan Plastik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3013,12 +3013,12 @@
       "judul_ki": "PROSES PEMBUATAN GRAFIT YANG BERPELAPIS NANOKOMPOSIT NIKEL-TABUNG NANOKARBON SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3030,12 +3030,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN BUSA CAMPURAN POLIETILEN DAN ETILEN VINIL ASETAT MENGGUNAKAN MESIN ROTATIONAL MOULDING",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Karet dan Plastik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3047,12 +3047,12 @@
       "judul_ki": "Metode pembuatan beton serat kekuatan tinggi dengan penambahan serat arang hidro serta produk yang dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Produk Mineral Bukan Logam",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3064,12 +3064,12 @@
       "judul_ki": "METODE MODIFIKASI JERAMI PADI DENGAN ULTRASONIK-PLASMA SEBAGAI BAHAN PEMBUAT KOMPOSIT POLIMER DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3081,12 +3081,12 @@
       "judul_ki": "METODE PEMBUATAN AEROGEL KOMPOSIT POLIVINIL ALKOHOL (PVA)/LIGNIN DARI LIMBAH LINDI HITAM TANDAN KOSONG KELAPA SAWIT (TKKS) SEBAGAI ADSORBEN METILEN BIRU DAN PRODUK YANG DIHASILKAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3098,12 +3098,12 @@
       "judul_ki": "KOMPOSISI, METODE, DAN ALAT PEMBUATAN PELAMPUNG BERBASIS BUSA DENGAN TEKNIK TEKAN PANAS",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3115,12 +3115,12 @@
       "judul_ki": "Komposisi, Proses Pembuatan, dan Produk Komposit Busa Sintaktik Hibrid Ringan dan Kuat",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Komposit",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3132,12 +3132,12 @@
       "judul_ki": "SISTEM DAN METODE PENGUKURAN KESUBURAN LAPISAN TANAH DENGAN KAMERA ENDOSKOPI",
       "jenis_ki": "Paten",
       "trl": 2,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Instrumentasi Pertanian",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3149,12 +3149,12 @@
       "judul_ki": "METODE JATUHAN DAN ALAT UKUR KEKERASAN KULIT LADA SETELAH PERENDAMAN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Jasa Pengujian Mutu Komoditas",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3166,12 +3166,12 @@
       "judul_ki": "MATERIAL MONOMER ORGANIK PELAPIS PERMUKAAN MEMBRAN GELATIN/CHA DAN METODE PELAPISANNYA MENGGUNAKAN DEPOSISI PLASMA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Coating & Material Medis",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3183,12 +3183,12 @@
       "judul_ki": "METODE PEMBUATAN PELAPIS ANTIMIKROBA DAN PELAPISAN KEMASAN TRADISIONAL BERBASIS PROPOLIS DAN NANOPARTIKEL SENG OKSIDA (ZnONP)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Coating & Kemasan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3200,12 +3200,12 @@
       "judul_ki": "FORMULASI DAN METODE PEMBUATAN KOMPOSIT SYNTACTIC FOAM BERBASIS RESIN VINYL ESTER",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Cat & Coating",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3228,12 +3228,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN MATERIAL VITRIMER EPOKSI DENGAN SENYAWA VANILIN TERMODIFIKASI",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3245,12 +3245,12 @@
       "judul_ki": "FORMULA BIJIH BIOPLASTIK DARI CAMPURAN PBAT DAN PLA DENGAN PENAMBAHAN PATI SINGKONG DAN SERBUK BEKATUL SERTA PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3262,12 +3262,12 @@
       "judul_ki": "ALAT DAN METODE UKUR PERUBAHAN KELUNAKAN KULIT  LADA MENGGUNAKAN SISTEM KENDALI DAN SENSOR  TOTAL DISSOLVED SOLID (TDS)",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3279,12 +3279,12 @@
       "judul_ki": "METODE PEMBUATAN LAPISAN TIPIS BERBASIS LASER NdYAG UNTUK  PENINGKATAN UMUR PIN DIES SKD 61",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3296,12 +3296,12 @@
       "judul_ki": "PROSES PEMBUATAN FILM BIOKOMPOSIT DARI PATI SAGU HMT DENGAN PENAMBAHAN SELULOSA MIKROKRISTAL DAN EKSTRAK SECANG SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3313,12 +3313,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN BAHAN PENYEMAIAN AWAN DAN WADAHNYA UNTUK MODIFIKASI CUACA DENGAN METODE PELONTAR",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3330,12 +3330,12 @@
       "judul_ki": "PROSES PEMBUATAN PATI SAGU TERMODIFIKASI HMT DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3347,12 +3347,12 @@
       "judul_ki": "METODE PEMBUATAN MATERIAL PLAT LOGAM BERLAPIS DENGAN INTERLAYER NANO NIKEL UNTUK MENINGKATKAN ADHESI DAN KETAHANAN KOROSI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3375,12 +3375,12 @@
       "judul_ki": "PROSES PEMBUATAN BENANG PILIN DARI LIMBAH KULIT ROTAN DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Tekstil",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3392,12 +3392,12 @@
       "judul_ki": "METODE SELF-ASSEMBLY UNTUK PEMBUATAN SUBSTRAT SERS CEPAT- KERING DAN FLEKSIBEL BERBASIS LAPISAN TIPIS NANOPARTIKEL PERAK PADA TISU LENSA OPTIK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Kimia/Sensor",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3409,12 +3409,12 @@
       "judul_ki": "SISTEM DAN METODE UKUR KECERAHAN KAPULAGA DENGAN PENGOPERASIAN JARAK JAUH",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Instrumentasi/Digital",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3426,12 +3426,12 @@
       "judul_ki": "SISTEM DAN METODE DETEKSI KEBOCORAN ARUS DENGAN SENSOR UV DI DALAM PANEL LISTRIK",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Instrumentasi/Elektronika",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3443,12 +3443,12 @@
       "judul_ki": "Proses sintesis nanopartikel perak ramah lingkungan menggunakan asam askorbat dan dietilenaminpentaasetat",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Kimia/Material",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3460,12 +3460,12 @@
       "judul_ki": "METODE SINTESIS ION IMPRINTED POLYMER (IIP) BERBASIS ASAM METAKRILAT DAN ETILEN GLIKOL DIMETAKRILAT (EGDMA) DENGAN PELARUT ETANOL-ASETONITRIL SEBAGAI ADSORBEN SELEKTIF LOGAM TIMBAL",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Material/Polimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3477,12 +3477,12 @@
       "judul_ki": "METODE PEMBUATAN GARAM RENDAH NATRIUM DARI RUMPUT LAUT  (Kappaphycus alvarezii)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Pangan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3494,12 +3494,12 @@
       "judul_ki": "KOMPOSIT AEROGEL BERBASIS SELULOSA-KITOSAN- METAL ORGANIC FRAMEWORK (MOF)DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Material/Polimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3511,12 +3511,12 @@
       "judul_ki": "FORMULA DAN PROSES PEMBUATAN BIOKOMPOSIT BERBAHAN LOW DENSITY POLYETHYLENE (LDPE), AMPAS TEH, DAN POLY (ETHYLENE-alt-MALEIC ANHYDRIDE)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Material/Polimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3528,12 +3528,12 @@
       "judul_ki": "KOMPOSISI VITRIMER EPOKSI YANG DAPAT DICETAK ULANG DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Material/Polimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3545,12 +3545,12 @@
       "judul_ki": "MATERIAL POLIURETAN PENYEMBUHAN DIRI BERBASIS BIO-ISOSIANAT TRIMER DAN SINTESISNYA MENGGUNAKAN REAKSI DIELS-ALDER",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3562,12 +3562,12 @@
       "judul_ki": "METODE PEMBUATAN SERBUK MATERIAL MAGNETIK TIMBAL HEKSAFERIT DARI BAHAN BAKU PASIR BESI ALAM DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3579,12 +3579,12 @@
       "judul_ki": "METODE PRODUKSI SUPERKONDUKTOR MgB₂ DENGAN PENAMBAHAN Fe DAN Sn MELALUI TEKNIK POWDER IN SEALED TUBE DAN HIGH ENERGY MILLING",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3596,12 +3596,12 @@
       "judul_ki": "KATALIS GENERASI GAS HIDROGEN BERBASIS NANOPARTIKEL KOBAL MAGNETIK DARI KOMPOSIT ZIF-67/KITOSAN UDANG DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3613,12 +3613,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN KOMPOSIT ARANG AKTIF BATANG BAMBU SEMBILANG DENGAN SENG OKSIDA DAN TEMBAGA OKSIDA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3641,12 +3641,12 @@
       "judul_ki": "PROSES PEMBUATAN BUAH MENGKUDU (Morinda citrifolia L.) DAN  JAHE EMPRIT (Zingiber officinale var. Amarum)SEBAGAI MINUMAN  FUNGSIONAL ANTIDIABETES DAN ANTIOKSIDAN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3691,12 +3691,12 @@
       "judul_ki": "METODE PEMBUATAN LAPISAN KOMPAK NANOPARTIKEL EMAS NANOSTAR, NANOROD, DAN NANOSPHERE",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3708,12 +3708,12 @@
       "judul_ki": "Metode Pembuatan Sudu Turbin untuk Pembangkit Listrik Tenaga Panas Bumi (PLTP) dan Produk Yang Dihasilkannya.",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3725,12 +3725,12 @@
       "judul_ki": "METODE SINTESIS OLIGOMER ASAM LAKTAT MELALUI POLIKONDENSASI LANGSUNG PADA TEKANAN VAKUM RENDAH DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3742,12 +3742,12 @@
       "judul_ki": "METODE PEMBUATAN SUBSTRAT SURFACE-ENHANCED RAMAN  SPECRTOSCOPY (SERS) MELALUI INTEGRASI LASER-INDUCED GRAPHENE OXIDE (LIGO)-GOLD NANOSTAR (AuNS) DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3759,12 +3759,12 @@
       "judul_ki": "METODA PEMBUATAN NANOSELULOSA TERMODIFIKASI DARI LIMBAH PELEPAH NIPAH (NYPA FRUTICANS WURMB/PALMAE) SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3776,12 +3776,12 @@
       "judul_ki": "METODE PEMBUATAN KAWAT SUPERKONDUKTOR MAGNESIUM DIBORIDA (MGB2) BERSELUBUNG BAJA TAHAN KARAT (SS) DENGAN TEKNIK POWDER-IN-TUBE (PIT) MELALUI OPTIMASI SUHU KRITIS (Tc) DAN RAPAT ARUS KRITIS (Jc) SERTA PROSES COLD DRAWING BERTAHAP",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3793,12 +3793,12 @@
       "judul_ki": "BONE GRAFT BIPHASIC CALCIUM PHOSPHATE BERBAHAN BAKU BATU GAMPING DENGAN SUBSTITUSI ZINC DAN METODE PEMBUATANNYA UNTUK TERAPI KERUSAKAN TULANG",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3810,12 +3810,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN MATERIAL KOMPOSIT KARBON AKTIF BATUBARA, LUMPUR MERAH, DAN MAGNETIT SEBAGAI ADSORBEN ZAT WARNA SINTETIK SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3827,12 +3827,12 @@
       "judul_ki": "KEMASAN PANGAN CERDAS BERBASIS PATI DAN BIO-METAL ORGANIC FRAMEWORKS (BIO-MOF) SERTA METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3844,12 +3844,12 @@
       "judul_ki": "PANEL KOMPOSIT SANDWICH MENGGUNAKAN SERAT KENAF/EPOKSI DENGAN INTI BUSA POLIURETAN DALAM PERFORMA AKUSTIK DAN KETAHANAN TERHADAP SINAR UV",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3861,12 +3861,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN PELAT BIPOLAR KOMPOSIT EBONIT UNTUK SEL BAHAN BAKAR MEMBRAN PENUKAR PROTON SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3878,12 +3878,12 @@
       "judul_ki": "METODE PRODUKSI NANOKONJUGAT FIKOSIANIN DAN NANOBONES EMAS (AuNBs) HASIL INTERAKSI MUATAN LISTRIK UNTUK APLIKASI TERAPI FOTODINAMIK DAN FOTOTERMAL SERTA PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3895,12 +3895,12 @@
       "judul_ki": "PROSES PEMBUATAN PERANCAH TULANG MAMPU LURUH BERBAHAN DASAR  POLI ASAM LAKTAT (PLA) DENGAN TEKNIK 3D PRINTING",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3912,12 +3912,12 @@
       "judul_ki": "PELINDIAN BERBANTUAN GELOMBANG MIKRO UNTUK EKSTRAKSI EMAS DARI BIJIH EMAS DENGAN MENGGUNAKAN OKSIDATOR IODIN DAN PELARUT TIPE DEEP EUTECTIC SOLVENT YANG RAMAH LINGKUNGAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3929,12 +3929,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN FILAMEN PENCETAK 3D BERBASIS MATERIAL KOMPOSIT DAUR ULANG POLIETILENA TEREFTALAT-POLIETILENA DENSITAS TINGGI-LIMBAH KULIT KOPI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3946,12 +3946,12 @@
       "judul_ki": "FORMULA HIDROGEL MENGANDUNG LIGNIN-KITOSAN DAN ASAM SALISILAT UNTUK PATCH ANTI JERAWAT DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3963,12 +3963,12 @@
       "judul_ki": "PROSES PEMISAHAN ASAM FOLAT ALAMI DARI JERUK (Citrus sp)  TERFERMENTASI UNTUK FORTIFIKAN MAKANAN KESEHATAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3980,12 +3980,12 @@
       "judul_ki": "FORMULASI FILM KOMPOSIT UNTUK PENGEMASAN MAKANAN BERBASIS KITOSAN, NANOPARTIKEL SENG DIOKSIDA DAN AMPAS KOPI GAYO SERTA METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -3997,12 +3997,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN EKSTRAK MINYAK BEKATUL  YANG MENGANDUNG TOKOTRIENOL SERTA PRODUK YANG  DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4014,12 +4014,12 @@
       "judul_ki": "PROSES PEMBUATAN MIKROKRISTALIN SELULOSA BERBAHAN DASAR SELULOSA BAKTERI SCOBY DARI KOMBUCHA JAMBU BIJI MERAH (Psidium guajava L)",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4042,12 +4042,12 @@
       "judul_ki": "KOMPOSISI KOMPOSIT AEROGEL BERBASIS SELULOSA-KITOSAN-ZEOLITIC IMIDAZOLATE FRAMEWORK-8 DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4070,12 +4070,12 @@
       "judul_ki": "Metode Penumbuhan Nanopartikel Emas Terfungsionalisasi Sitrat Berbasis Hasil Ablasi Laser dan Produk yang Dihasilkan",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4087,12 +4087,12 @@
       "judul_ki": "FORMULASI BIOFILM KOMPOSIT UNTUK PENGEMASAN MAKANAN BERBASIS KITOSAN, SENG OKSIDA DAN EKSTRAK Terminalia catappa SERTA METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4104,12 +4104,12 @@
       "judul_ki": "KOMPOSISI FILM PINTAR BIODEGRADABEL BERBASIS POLIVINIL  ALKOHOL DAN PATI DENGAN NANOCLAY, MINYAK KAYU MANIS, DAN  ANTOSIANIN SEBAGAI INDIKATOR VISUAL PEMBUSUKAN IKAN SERTA  METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4121,12 +4121,12 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN PELAPIS UNTUK BUAH DUKU BERBASIS POLIVINIL ALKOHOL/KARBOKSIMETIL KITOSAN DENGAN BAHAN AKTIF NANOCLAY DAN MINYAK ESENSIAL",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4138,12 +4138,12 @@
       "judul_ki": "FORMULA DAN PROSES PEMBUATAN MATERIAL BIOKOMPATIBEL BERBAHAN POLIKAPROLAKTON, SELULOSA SABUT KELAPA, DAN EKSTRAK DAUN DADAP (Erythrina subumbrans)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4155,12 +4155,12 @@
       "judul_ki": "BIOPOLIMER POLI-HIDROKSI-BUTIRAT (PHB) DARI GULA PATI SINGKONG MENGGUNAKAN BAKTERI Bacillus megaterium B1465 DAN KARAKTERISTIKNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4172,12 +4172,12 @@
       "judul_ki": "METODE IMPREGNASI BILAH BAMBU DAN PRODUK YANG DIHASILKAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik & Kemasan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4189,12 +4189,12 @@
       "judul_ki": "KOMPOSISI ARANG DARI LIMBAH BIOMASSA SEBAGAI BAHAN PENGISI PADA KOMPOSIT SEMEN RAMAH LINGKUNGAN DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4206,12 +4206,12 @@
       "judul_ki": "PROSES PEMBUATAN FILM BIOPLASTIK DARI CAMPURAN BIOPOLIMER PATI AREN DAN KITOSAN SEBAGAI SEPARATOR ALTERNATIF PADA BATERAI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4223,12 +4223,12 @@
       "judul_ki": "SISTEM INSTRUMENTASI BERBASIS REFLEKTANSI SPEKTRAL ULTRAVIOLET UNTUK KARAKTERISASI DAN PEMANTAUAN STATUS HIDRASI TANAMAN DALAM OPTIMASI DISTRIBUSI AIR",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4240,12 +4240,12 @@
       "judul_ki": "Material Sensor Merkuri Berbasis Nanopartikel Emas dengan Lapisan Polimer Steris dan Metode Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4257,12 +4257,12 @@
       "judul_ki": "METODE MATRIKS UNTUK MENYORTIR KECACATAN BIJI KOPI",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4285,12 +4285,12 @@
       "judul_ki": "METODE PEMBUATAN SILIKON BERPORI DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4313,12 +4313,12 @@
       "judul_ki": "METODE SINTESIS NANOKOMPOSIT SENG OKSIDA DAN ANTOSIANIN  DARI EKSTRAK Illicium verum DAN Brassica oleracea var. Capitata f.  rubra SEBAGAI MATERIAL ANTIBAKTERI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4330,12 +4330,12 @@
       "judul_ki": "Proses sintesis satu tahap nanopartikel perak ramah lingkungan berbasis asam askorbat dan sodium tartrat",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4347,12 +4347,12 @@
       "judul_ki": "FORMULA HIDROGEL MENGANDUNG LIGNIN-KITOSAN DAN ASAM SALISILAT UNTUK PATCH ANTI JERAWAT DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4364,12 +4364,12 @@
       "judul_ki": "METODE PRODUKSI SUPERKONDUKTOR Pr2CuO4 DENGAN PENAMBAHAN Ce MELALUI TEKNIK PLANETARY BALL MILLING DAN DUAL STEP VACUM ANNEALING",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4381,12 +4381,12 @@
       "judul_ki": "PROSES PEMBUATAN MINUMAN KESEHATAN BERBASIS JAHE GAJAH  (Zingiber officinale var. officinarum) MELALUI FERMENTASI SCOBY  DENGAN PENAMBAHAN SUMBER KARBON GULA DAN MADU UNTUK  MENINGKATKAN AKTIVITAS ANTIDIABETIK DAN ANTIBAKTERI",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "N - AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS",
+      "sektor_utama": "Industri Pangan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "N",
-          "judul": "AKTIVITAS PROFESIONAL, ILMIAH, DAN TEKNIS"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4398,12 +4398,12 @@
       "judul_ki": "Proses pembuatan panel Sandwich komposit berbasis material inti polipropilena bentuk sarang lebah dan produk yang dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4415,12 +4415,12 @@
       "judul_ki": "PROSES PEMBUATAN PAPAN KOMPOSIT BERARAH DARI BILAH TIPIS BAMBU TERIMPREGNASI DAN PRODUK YANG DIHASILKAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4465,12 +4465,12 @@
       "judul_ki": "METODE PEMBUATAN LAPISAN TIPIS NANOPARTIKEL Ag pada SUBSTRAT SILIKON WAFER (Si), BESI (Fe), TEMBAGA (Cu) dan SILIKON RUBBER DENGAN TEKNIK PULSED LASER DEPOSITION (PLD) SEBAGAI SUBSTRAT SERS",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4482,12 +4482,12 @@
       "judul_ki": "Alat Bantu untuk Mengurangi Selip Roda Truk dengan Rangkaian Rantai Horizontal",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Ekstrak/Bahan Bioaktif",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4499,12 +4499,12 @@
       "judul_ki": "Metode pembuatan dan komposisi lotion minyak kayu putih (melaleuca cajuputi) untuk melembabkan kulit",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kosmetik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4516,12 +4516,12 @@
       "judul_ki": "PAPAN KOMPOSIT BERBAHAN POLIPROPILENA DAUR ULANG, KOKOPIT, DAN JERAMI PADI SEBAGAI BAHAN ALTERNATIF BANGUNAN PERKAPALAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4533,12 +4533,12 @@
       "judul_ki": "LOSION ANTI NYAMUK DARI MINYAK KAYU PUTIH DAN EKSTRAK  LAVENDER",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Produk Perawatan Tubuh",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4550,12 +4550,12 @@
       "judul_ki": "KOMPOSISI BIOKOMPOSIT POLIKAPROLAKTON DAN SODIUM ALGINAT DENGAN PENAMBAHAN SELULOSA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Bioplastik & Material Polimer Biodegradable",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4567,12 +4567,12 @@
       "judul_ki": "BIOKOMPOSIT POLIKAPROLAKTON DAN SODIUM ALGINAT DENGAN PENAMBAHAN SELULOSA DAN LIGNIN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4584,12 +4584,12 @@
       "judul_ki": "PROSES PEMBUATAN KARET ALAM TERHIDROGENASI MENGGUNAKAN HIDRAZIN DENGAN PELARUT ORGANIK",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Karet & Material Polimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4601,12 +4601,12 @@
       "judul_ki": "PROSES PEMBUATAN BETON DENGAN PENGISI ARANG HIDRO DAN HIDROGEL DARI SERAT ALAM",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4618,12 +4618,12 @@
       "judul_ki": "PROSES PEMBUATAN SERAT NANO KARBON BERBASIS LIGNIN BIOMASSA DARI LIMBAH PULP KAYU AKASIA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4635,12 +4635,12 @@
       "judul_ki": "METODE ISOLASI SELULOSA DARI SABUT KELAPA MENGGUNAKAN HIDROPEROKSI ASAM SITRAT",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4652,12 +4652,12 @@
       "judul_ki": "FORMULASI LEMBARAN BIOKOMPOSIT BERBAHAN LOW DENSITY POLY-ETHYLENE, LIGNIN DAN LIGNOSULFONAT",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4669,12 +4669,12 @@
       "judul_ki": "METODE SINTESIS 2,3-DIALDEHIDA SELULOSA (DAC) DARI SELULOSA MIKROKRISTALIN (MCC)",
       "jenis_ki": "Lainnya",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Kimia/Biopolimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4697,12 +4697,12 @@
       "judul_ki": "Metode Sintesis Hidroksiapatit dari Limbah Cangkang Landak Laut (Arbacia tripneustes) untuk Aplikasi Scaffold Biomedis",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4714,12 +4714,12 @@
       "judul_ki": "KOMPOSIT TERMOPLASTIK POLIPROPILENA YANG DIPERKUAT SERAT KENAF",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4731,12 +4731,12 @@
       "judul_ki": "LAPISAN ANTI-REFLEKSI KOMPOSIT TIO₂–AL₂O₃ PADA SEL SURYA  SILIKON DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4748,12 +4748,12 @@
       "judul_ki": "PROSES PEMBUATAN HIDROGEL DARI SABUT KELAPA DAN TANDAN KOSONG KELAPA SAWIT SEBAGAI PEMBENAH TANAH DAN MATERIAL UNTUK PUPUK LEPAS LAMBAT",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4765,12 +4765,12 @@
       "judul_ki": "PROSES EKSTRAKSI RUMPUT LAUT HIJAU ULVA SP. SEBAGAI  ANTIOKSIDAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4782,12 +4782,12 @@
       "judul_ki": "MIKROSKOP MODIFIKASI DENGAN PENGGERAK TIGA DIMENSI UNTUK PENINGKATAN BIDANG PANDANG DAN KEDALAMAN FOKUS OBJEK BERUKURAN MIKRO MELALUI TEKNIK FOCUS STACKING DAN TILE STITCHING",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4810,12 +4810,12 @@
       "judul_ki": "PERANGKAT EVAPORATIF UNTUK EKSTRAKSI CAIRAN GETAH TALUS  BERNILAI TAMBAH",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Plastik & Kemasan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4827,12 +4827,12 @@
       "judul_ki": "METODE SINTESA SENYAWA TURUNAN GRAFENA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4844,12 +4844,12 @@
       "judul_ki": "METODE SINTESIS NANOPARTIKEL EMAS(AuNPs) MENGGUNAKAN TRIETHYLAMINE DENGAN PROSES BERTAHAP",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4861,12 +4861,12 @@
       "judul_ki": "Phase change material berbasis lilin lebah dan titanium dioksida untuk penyimpan energi termal",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4878,12 +4878,12 @@
       "judul_ki": "Metode Sintesis Komposit Karbon Aktif–Magnetit (Fe₃O₄) Berbasis Tandan Kosong Kelapa Sawit untuk Adsorpsi Zat Warna Congo Red",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4895,12 +4895,12 @@
       "judul_ki": "METODE ENKAPSULASI NANOKAPSUL SEDIAAN ANTIKANKER PAYUDARA DARI EKSTRAK TAPAK LIMAN DENGAN METAL-ORGANIC FRAMEWORKS",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4923,12 +4923,12 @@
       "judul_ki": "Sistem Pengukuran dan Pengujian berbasis Program Komputer untuk Electric Engine",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4940,12 +4940,12 @@
       "judul_ki": "150 HP Aircraft Engine Test Bench",
       "jenis_ki": "Desain Industri",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pesawat Terbang",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4957,12 +4957,12 @@
       "judul_ki": "Perangkat User Terminal Satelit Konstelasi Berbasis SDR",
       "jenis_ki": "Desain Industri",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pesawat Terbang",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4974,12 +4974,12 @@
       "judul_ki": "Pesawat Udara Nir Awak Bersayap Tetap dengan Struktur Rusuk Silang pada Sayap",
       "jenis_ki": "Desain Industri",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pesawat Terbang",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -4991,12 +4991,12 @@
       "judul_ki": "Perangkat Lunak Antarmuka Modul Sistem Pengendali Data Muatan Satelit LAPAN (Payload Data Handling System [PDHS])",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5008,12 +5008,12 @@
       "judul_ki": "Perangkat Lunak Pengatur Kompensasi Doppler Pada Frekuensi Radio UHF/VHF",
       "jenis_ki": "Hak Cipta",
       "trl": 7,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5025,12 +5025,12 @@
       "judul_ki": "KAMERA SATELIT DENGAN PEMANAS SENSOR CCD",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kamera Satelit",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5042,12 +5042,12 @@
       "judul_ki": "ALAT UJI GAYA DORONG STATIK UNTUK SISTEM PROPULSI PESAWAT UDARA NIR AWAK KELAS MEDIUM ALTITUDE LONG ENDURANCE (MALE)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Dirgantara & Roket",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5059,12 +5059,12 @@
       "judul_ki": "SENSOR INTENSITAS CAHAYA MATAHARI BERBASIS FOTODIODA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5076,12 +5076,12 @@
       "judul_ki": "METODE PERAKITAN PANEL SURYA BERBASIS SEL SURYA TRIPLE JUNCTION GALLIUM ARSENIDE UNTUK APLIKASI SATELIT DAN MISI RUANG ANGKASA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "D - PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN",
+      "sektor_utama": "Energi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "D",
-          "judul": "PENYEDIAAN LISTRIK, GAS, UAP/AIR PANAS, DAN UDARA DINGIN"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5093,12 +5093,12 @@
       "judul_ki": "SISTEM PEMANTAUAN GELOMBANG INFRASONIK TERHADAP BAHAYA BENCANA",
       "jenis_ki": "Paten",
       "trl": 8,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronika dan Optik",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5110,12 +5110,12 @@
       "judul_ki": "PATCH ANTENA SEDERHANA DENGAN RADIATOR BERBENTUK QUADCOPTER",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5127,12 +5127,12 @@
       "judul_ki": "ALAT PENGUJI SISTEM PENDETEKSI KEGAGALAN SENSOR DEFLEKSI BIDANG KENDALI TERBANG PESAWAT TERBANG EKSPERIMENTAL",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5144,12 +5144,12 @@
       "judul_ki": "ALAT BANTU UJI DOUBLE CANTILEVER BEAM (DCB) DENGAN SAMBUNGAN LOADING BLOCK",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5161,12 +5161,12 @@
       "judul_ki": "ANTENA PATCH MULTILAYER BERPOLARISASI MELINGKAR UNTUK APLIKASI PESAWAT UDARA NIR AWAK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Dirgantara & Roket",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5178,12 +5178,12 @@
       "judul_ki": "SISTEM EMULATOR KANAL BERBASIS SDR UNTUK SIMULASI KOMUNIKASI PUNA A2G DENGAN MODEL FADING RICIAN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Digital/Telekomunikasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5195,12 +5195,12 @@
       "judul_ki": "METODE BEAMFORMING ADAPTIF UNTUK LOKALISASI SUMBER INFRASONIK/INFRASOUND LETUSAN GUNUNG BERAPI",
       "jenis_ki": "Paten",
       "trl": 8,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5212,12 +5212,12 @@
       "judul_ki": "Sistem dan Metode Pengaturan Reset On Board Computer Satelit Berbasis Real Time Clock",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5229,12 +5229,12 @@
       "judul_ki": "METODE PENINGKATAN PENERIMAAN SINYAL AIS MELALUI ORIENTASI ANTENA TERHADAP ARAH PENERBANGAN SATELIT",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5257,12 +5257,12 @@
       "judul_ki": "PESAWAT TERBANG TANPA AWAK  DENGAN KOMPARTEMEN PEMBAWA  MUATAN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pesawat Terbang",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5274,12 +5274,12 @@
       "judul_ki": "DUDUKAN ALAT PENGAMBIL GAMBAR UNTUK PESAWAT UDARA NIR AWAK",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri UAV & Dirgantara",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5291,12 +5291,12 @@
       "judul_ki": "DUDUKAN KAMERA DENGAN KEMAMPUAN PEREDAM PASIF GETARAN YANG DIPASANG PADA PESAWAT TERBANG TANPA AWAK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5308,12 +5308,12 @@
       "judul_ki": "Software antarmuka modul kontrol elektronik thruster bipropellan versi 2.0",
       "jenis_ki": "Hak Cipta",
       "trl": 5,
-      "sektor_utama": "K - AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [
         {
           "rank": 1,
-          "kode": "K",
-          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5347,12 +5347,12 @@
       "judul_ki": "Formula Teh Celup Ganoderma Terfermentasi dan Proses Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5364,12 +5364,12 @@
       "judul_ki": "Formulasi Kukis Sorgum Dengan Campuran Ekstrak Kulit Manggis Dan Produk Yang Dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Makanan & Minuman",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5392,12 +5392,12 @@
       "judul_ki": "AGEN  PEMACU  PERTUMBUHAN  TANAMAN  JAGUNG  BERBASIS  FILTRAT  KULTUR Trichoderma asperellum AC.3, PROSES PEMBUATAN, DAN PENGGUNAANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5409,12 +5409,12 @@
       "judul_ki": "EDIBLE COATING BERBASIS EKSTRAK DAUN SIRIH CINA (Peperomia pellucida) DAN APLIKASINYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pangan & Pascapanen",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5426,12 +5426,12 @@
       "judul_ki": "SEDIAAN EKTRAK JAMUR SHIITAKE DALAM BENTUK MIKROENKAPSULASI DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5443,12 +5443,12 @@
       "judul_ki": "Komposisi Pelapis Dan Metode Pelapisan Bioplastik Berbasis Pati Untuk Aplikasi Kemasan Aktif  Pangan Serta Produk Yang Dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Kemasan/Biopolimer",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5471,12 +5471,12 @@
       "judul_ki": "Proses pembuatan sambal tabur kaya protein",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Pangan Olahan",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5488,12 +5488,12 @@
       "judul_ki": "Produk Hidrolisat Sorgum Merah Sebagai Pangan Fungsional",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5527,12 +5527,12 @@
       "judul_ki": "METODE HYBRID VULKANISASI RADIASI LATEKS KARET ALAM UNTUK ALAT KONTRASEPSI DAN MEDIS",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Karet",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5555,12 +5555,12 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN HIDROGEL ANTIBAKTERI STERIL IRADIASI BERBAHAN DEKSTRAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5572,12 +5572,12 @@
       "judul_ki": "Perangkat Deteksi Intensitas Berkas Partikel/Beam Probe Pada Siklotron Yang Terintegrasi Dengan Pendingin",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5589,12 +5589,12 @@
       "judul_ki": "PROSES PEMBUATAN HIDROGEL STERIL IRADIASI GAMMA BERBAHAN ALGINAT DAN POLIETILEN GLIKOL DIAKRILAT SEBAGAI MATRIKS PEMBAWA NANO PERAK DAN KURKUMIN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "-",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
@@ -5606,12 +5606,12 @@
       "judul_ki": "Pupuk Hayati Inovatif untuk Mitigasi Stres Abiotik pada Tanaman Padi",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "C - INDUSTRI",
+      "sektor_utama": "Industri Kimia & Biokimia",
       "kbli": [
         {
           "rank": 1,
-          "kode": "C",
-          "judul": "INDUSTRI"
+          "kode": "-",
+          "judul": "-"
         }
       ],
       "justifikasi": "",
