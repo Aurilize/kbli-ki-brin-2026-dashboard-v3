@@ -6,7 +6,6 @@ on:
       - "data/input/**"
       - "scripts/generate_data.py"
       - ".github/workflows/generate-data.yml"
-      - "data.json"
   workflow_dispatch:
 
 permissions:
