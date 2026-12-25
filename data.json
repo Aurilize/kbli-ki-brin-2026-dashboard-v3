@@ -5,12 +5,12 @@
     "source_sheet": "Semua Data 347",
     "trl_source": "TKT Terverifikasi",
     "sector_source_column": "Sektor Utama",
-    "kbli_source_column": "Data KI All / KBLI 1 digit full",
+    "kbli_source_column": "KBLI 1 digit full",
     "total_records": 347,
-    "matched_kbli_records": 298,
-    "unmatched_kbli_records": 49,
+    "matched_kbli_records": 347,
+    "unmatched_kbli_records": 0,
     "trl_6_plus_total": 70,
-    "sector_source": "Sektor Utama existing + title-based completion for blanks",
+    "sector_source": "Kompilasi_TKT_347_dengan_KBLI_sektor_revisi.xlsx / column Sektor Utama",
     "sector_filled_missing": 94
   },
   "records": [
@@ -21,7 +21,13 @@
       "jenis_ki": "Hak Cipta",
       "trl": 4,
       "sektor_utama": "Jasa Teknologi Informasi",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "K",
+          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -49,7 +55,13 @@
       "jenis_ki": "Desain Industri",
       "trl": 4,
       "sektor_utama": "Industri Elektronik & Instrumen",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -298,7 +310,13 @@
       "jenis_ki": "Hak Cipta",
       "trl": 6,
       "sektor_utama": "Jasa Teknologi Informasi",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "K",
+          "judul": "AKTIVITAS TELEKOMUNIKASI, PEMROGRAMAN KOMPUTER, KONSULTANSI, INFRASTRUKTUR KOMPUTASI, DAN JASA INFORMASI LAINNYA"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -513,7 +531,13 @@
       "jenis_ki": "Hak Cipta",
       "trl": 4,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -694,7 +718,13 @@
       "jenis_ki": "Hak Cipta",
       "trl": 4,
       "sektor_utama": "Industri Elektronik & Instrumen",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -824,7 +854,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Industri Elektronik & Instrumen",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -1056,7 +1092,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Mesin & Peralatan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -1611,7 +1653,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -1826,7 +1874,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Pengelolaan Lingkungan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "E",
+          "judul": "PENYEDIAAN AIR; PENGELOLAAN AIR LIMBAH, PENANGANAN LIMBAH, DAN REMEDIASI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -1973,7 +2027,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -1984,7 +2044,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -1995,7 +2061,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2006,7 +2078,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2017,7 +2095,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2062,7 +2146,13 @@
       "jenis_ki": "Paten",
       "trl": 6,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2073,7 +2163,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2101,7 +2197,13 @@
       "jenis_ki": "Paten",
       "trl": 6,
       "sektor_utama": "Pengelolaan Lingkungan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2112,7 +2214,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2259,7 +2367,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2287,7 +2401,13 @@
       "jenis_ki": "Paten",
       "trl": 6,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -2349,7 +2469,13 @@
       "jenis_ki": "Paten",
       "trl": 5,
       "sektor_utama": "Industri Farmasi & Biotek",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "R",
+          "judul": "AKTIVITAS KESEHATAN MANUSIA DAN AKTIVITAS SOSIAL"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2649,7 +2775,13 @@
       "jenis_ki": "Hak Cipta",
       "trl": 3,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2728,7 +2860,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2756,7 +2894,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -2818,7 +2962,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3220,7 +3370,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3367,7 +3523,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3633,7 +3795,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3661,7 +3829,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3672,7 +3846,13 @@
       "jenis_ki": "Paten",
       "trl": 2,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -3683,7 +3863,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4034,7 +4220,13 @@
       "jenis_ki": "Paten",
       "trl": 5,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4062,7 +4254,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4277,7 +4475,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4305,7 +4509,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Mesin & Peralatan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4435,7 +4645,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Industri Mesin & Peralatan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -4446,7 +4662,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4457,7 +4679,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4689,7 +4917,13 @@
       "jenis_ki": "Paten",
       "trl": 5,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4802,7 +5036,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -4915,7 +5155,13 @@
       "jenis_ki": "Paten",
       "trl": 3,
       "sektor_utama": "Industri Material Maju",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -5249,7 +5495,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Industri Elektronik & Instrumen",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "H",
+          "judul": "TRANSPORTASI DAN PENYIMPANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -5328,7 +5580,13 @@
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 8,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -5339,7 +5597,13 @@
       "jenis_ki": "Paten",
       "trl": 9,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -5384,7 +5648,13 @@
       "jenis_ki": "Paten",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -5463,7 +5733,13 @@
       "jenis_ki": "Paten",
       "trl": 4,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "I",
+          "judul": "AKTIVITAS PENYEDIAAN AKOMODASI DAN MAKAN MINUM"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": false
     },
@@ -5508,7 +5784,13 @@
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -5519,7 +5801,13 @@
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 7,
       "sektor_utama": "Pertanian & Agroindustri",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "A",
+          "judul": "PERTANIAN, KEHUTANAN, DAN PERIKANAN"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
@@ -5547,7 +5835,13 @@
       "jenis_ki": "Paten",
       "trl": 6,
       "sektor_utama": "Industri Mesin & Peralatan",
-      "kbli": [],
+      "kbli": [
+        {
+          "rank": 1,
+          "kode": "C",
+          "judul": "INDUSTRI"
+        }
+      ],
       "justifikasi": "",
       "trl_6_plus": true
     },
