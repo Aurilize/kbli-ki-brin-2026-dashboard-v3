@@ -9,7 +9,9 @@
     "total_records": 347,
     "matched_kbli_records": 298,
     "unmatched_kbli_records": 49,
-    "trl_6_plus_total": 70
+    "trl_6_plus_total": 70,
+    "sector_source": "Sektor Utama existing + title-based completion for blanks",
+    "sector_filled_missing": 94
   },
   "records": [
     {
@@ -18,7 +20,7 @@
       "judul_ki": "LabFonStudio versi 1.0",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -46,7 +48,7 @@
       "judul_ki": "Lampu Pelampung Suar",
       "jenis_ki": "Desain Industri",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -295,7 +297,7 @@
       "judul_ki": "SisMonSBNP v1.0",
       "jenis_ki": "Hak Cipta",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Jasa Teknologi Informasi",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -510,7 +512,7 @@
       "judul_ki": "Aplikasi untuk Analisis Pengaruh Iklim terhadap Sebaran Tuberkulosis",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -691,7 +693,7 @@
       "judul_ki": "Hybrid RGB-D",
       "jenis_ki": "Hak Cipta",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -821,7 +823,7 @@
       "judul_ki": "PERANGKAT LAMPU PELAMPUNG SUAR INTELLIGENT DENGAN PENGATURAN CHARACTER CODE SECARA REMOTE MENGGUNAKAN LORA",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -917,7 +919,7 @@
       "judul_ki": "CASING PORTABEL UNTUK ALAT PEMINDAI DAUN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -1053,7 +1055,7 @@
       "judul_ki": "Mesin Pengering Menggunakan Dua Drum Berputar Dengan Sumber Panas Yang Dapat Dirubah",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -1302,7 +1304,7 @@
       "judul_ki": "Propeler Kapal Dengan Bentuk Foil Ogival  Yang Dimodifikasi Rasio Cambernya",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Perkapalan",
       "kbli": [
         {
           "rank": 1,
@@ -1387,7 +1389,7 @@
       "judul_ki": "ALAT DAN METODE PENGURANGAN RIAK ARUS PADA PENGONTROL MOTOR BRUSHLESS DIRECT CURRENT (BLDC)",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
@@ -1404,7 +1406,7 @@
       "judul_ki": "Modul Pijakan Kaki Piezoelektrik Penghasil Energi Listrik",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
@@ -1438,7 +1440,7 @@
       "judul_ki": "DESAIN KAPAL PATROLI CEPAT 38 METER DENGAN BENTUK LAMBUNG DAN PENGATUR STABILITAS UNTUK MENINGKATKAN EFISIENSI OPERASIONAL",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Perkapalan",
       "kbli": [
         {
           "rank": 1,
@@ -1523,7 +1525,7 @@
       "judul_ki": "SISTEM PENGUKURAN KEKUATAN DAN GERAKAN PERENANG SECARA NIRKABEL",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -1608,7 +1610,7 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN KATALIS NIFE/SAPO11 PADA PROSES HIDRODEOKSIGENASI MINYAK NABATI NON PANGAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -1823,7 +1825,7 @@
       "judul_ki": "SISTEM PENGOLAHAN HIDROTERMAL PORTABEL UNTUK LIMBAH MAKANAN INSTITUSIONAL",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -1868,7 +1870,7 @@
       "judul_ki": "Metode Remediasi Tanah Tercemar Minyak Mentah Dengan Teknik Dispersif Desorpsi Termal",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [
         {
           "rank": 1,
@@ -1970,7 +1972,7 @@
       "judul_ki": "Komposisi Medium Pertumbuhan Bakteri Asam Laktat Untuk Probiotik Ternak Ruminansia",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -1981,7 +1983,7 @@
       "judul_ki": "Tepung ubi kayu termodifikasi dan proses yang dihasilkannya",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -1992,7 +1994,7 @@
       "judul_ki": "2.        Kit Untuk Mendeteksi 25 Tipe Human Papiloma Virus (HPV)  Secara Tidak Invasif",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2003,7 +2005,7 @@
       "judul_ki": "7.        METODE PENYIMPANAN SAMPEL URIN MENGGUNAKAN KERTAS SARING",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2014,7 +2016,7 @@
       "judul_ki": "Pupuk Organik Hayati Cair Dan Proses Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2059,7 +2061,7 @@
       "judul_ki": "Formulasi  Tepung Biostimulan Berbahan Aktif Bakteri Halotoleran Asal Pesisir  Pantai Utara Jawa Nitratireductor aquibiodomus (Penghasil 1- Aminocyclopropane-1-Carboxylate), Brevibacterium Sp (Penambat  Nitrogen) dan Salinicola Tamaricis (Pelarut Fosfat) untuk Induksi  Toleransi Tanaman terhadap Cekaman Salinitas",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2070,7 +2072,7 @@
       "judul_ki": "Kit Deteksi Mutasi Δ69-Δ70 Virus Sars-Cov 2 Berbasis Sybr Green I qQPCR",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2098,7 +2100,7 @@
       "judul_ki": "FORMULASI DAN PROSES PEMBUATAN BIOAKTIVATOR UNTUK FERMENTASI LIMBAH ORGANIK PADAT (FLOP)",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2109,7 +2111,7 @@
       "judul_ki": "8.        KIT UNTUK MENGANALISIS GENOM UTUH HUMAN PAPILLOMAVIRUS (HPV) TIPE 16",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2188,7 +2190,7 @@
       "judul_ki": "METODE PERBANYAKAN TANAMAN ANDALIMAN (Zanthoxylum acanthopodium)",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2205,7 +2207,7 @@
       "judul_ki": "Formulasi Pupuk Organik Hayati Cair berbasis Rizobakteri Multifungsi Untuk Meningkatkan Kesehatan Tanah dan Produktivitas Tanaman Bawang dan Proses Pembuatannya",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2222,7 +2224,7 @@
       "judul_ki": "FORMULASI BIO-SEED COATING MENGGUNAKAN JAMUR Trichoderma asperellum SEBAGAI PELAPIS BENIH CABAI MERAH (Capsicum annum L) DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2256,7 +2258,7 @@
       "judul_ki": "Metode Pembutan Nano Liposom dari Fosfolipid Kedelai dan Formulasi  Medium  Pengencer  Nano  Liposom  Sebagai  Kriopreservasi   Spermatozoa",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2284,7 +2286,7 @@
       "judul_ki": "METODE OPTIMASI PROTOKOL REGENERASI KALUS SOMATIK EMBRYOGENIK TEBU (Saccharum officinarum L.) DENGAN KOMBINASI SUMBER KARBON DAN HORMON PERTUMBUHAN TANAMAN",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -2295,7 +2297,7 @@
       "judul_ki": "Kaset Ekspresi untuk Pustaka Plasmid Rekombinan yang Mengekspresikan Gen Penyandi Kitinase dari Sorgum Manis (Sorghum bicolor L. Moench) Aksesi Nusa Tenggara Timur",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2312,7 +2314,7 @@
       "judul_ki": "Kaset Ekspresi untuk Pustaka Plasmid Rekombinan yang Mengekspresikan Gen Penyandi Protein Reseptor PcLYM2-1 dari Tanaman Populus x canescens",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2329,7 +2331,7 @@
       "judul_ki": "Kaset Ekspresi Gen Penyandi Kitinase dari Sorgum (Sorghum bicolor (L.) Moench) Indonesia Aksesi Kempul",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2346,7 +2348,7 @@
       "judul_ki": "METODE PEROLEHAN KLON TUNGGAL SEL KANKER PAYUDARA TRIPEL NEGATIF YANG MENGEKSPRESIKAN PROTEIN FLUORESENS mCHERRY DENGAN PENANDA EKSPRESI N-CADHERIN",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2595,7 +2597,7 @@
       "judul_ki": "KOMPOSISI SUAR PENYEMAI AWAN HIGROSKOPIS UNTUK MODIFIKASI CUACA DAN METODE PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -2612,7 +2614,7 @@
       "judul_ki": "Komposisi Larutan Higroskopis Natrium Klorida dan Metanol  sebagai Bahan Semai Awan untuk Teknologi Modifikasi Cuaca",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -2646,7 +2648,7 @@
       "judul_ki": "Model Penghitungan Tingkat Kesuburan Perairan Di wilayah Laut Dalam",
       "jenis_ki": "Hak Cipta",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2674,7 +2676,7 @@
       "judul_ki": "PROSES PRODUKSI SENG OKSIDA (ZnO) DENGAN BAHAN BAKU HASIL SAMPING SINTESIS FENIL HIDROKSIL AMIN",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -2725,7 +2727,7 @@
       "judul_ki": "METODE PEMBUATAN KOMPOSIT EPOKSI RINGAN-KUAT BERBASIS SERAT KACA TERFUNGSIONALISASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2736,7 +2738,7 @@
       "judul_ki": "METODE PEMBUATAN KOMPOSIT EPOKSI RINGAN-KUAT BERBASIS SERAT KENAF TERFUNGSIONALISASI",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -2753,7 +2755,7 @@
       "judul_ki": "Komposit Sandwich Epoxy–Glass Microballoon dengan Lapisan Serat Karbon Multilapis Berdensitas Rendah dan Berkekuatan Tinggi untuk Aplikasi Struktural Ringan",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -2815,7 +2817,7 @@
       "judul_ki": "KLINKER SEMEN DENGAN PENAMBAHAN MATERIAL BASALT DAN BATUBARA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3064,7 +3066,7 @@
       "judul_ki": "METODE MODIFIKASI JERAMI PADI DENGAN ULTRASONIK-PLASMA SEBAGAI BAHAN PEMBUAT KOMPOSIT POLIMER DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -3081,7 +3083,7 @@
       "judul_ki": "METODE PEMBUATAN AEROGEL KOMPOSIT POLIVINIL ALKOHOL (PVA)/LIGNIN DARI LIMBAH LINDI HITAM TANDAN KOSONG KELAPA SAWIT (TKKS) SEBAGAI ADSORBEN METILEN BIRU DAN PRODUK YANG DIHASILKAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [
         {
           "rank": 1,
@@ -3098,7 +3100,7 @@
       "judul_ki": "KOMPOSISI, METODE, DAN ALAT PEMBUATAN PELAMPUNG BERBASIS BUSA DENGAN TEKNIK TEKAN PANAS",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -3217,7 +3219,7 @@
       "judul_ki": "2.\tKOMPOSISI DAN METODE PEMBUATAN KOMPON BIODEGRADABLE NANOKOMPOSIT BERBASIS PATI TAPIOKA, LINEAR LOW DENSITY POLYETHYLENE, DAN ORGANO SILIKA DENGAN PEMBENTUKAN MASTERBATCH",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3228,7 +3230,7 @@
       "judul_ki": "KOMPOSISI DAN METODE PEMBUATAN MATERIAL VITRIMER EPOKSI DENGAN SENYAWA VANILIN TERMODIFIKASI",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -3245,7 +3247,7 @@
       "judul_ki": "FORMULA BIJIH BIOPLASTIK DARI CAMPURAN PBAT DAN PLA DENGAN PENAMBAHAN PATI SINGKONG DAN SERBUK BEKATUL SERTA PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -3262,7 +3264,7 @@
       "judul_ki": "ALAT DAN METODE UKUR PERUBAHAN KELUNAKAN KULIT  LADA MENGGUNAKAN SISTEM KENDALI DAN SENSOR  TOTAL DISSOLVED SOLID (TDS)",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -3364,7 +3366,7 @@
       "judul_ki": "METODA SINTESIS HIDROGEL BERBASIS KITOSAN YANG MEMILIKI KESTABILAN MEKANIK DAN ADHESI DAN PRODUK YANG DIHASILKAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3545,7 +3547,7 @@
       "judul_ki": "MATERIAL POLIURETAN PENYEMBUHAN DIRI BERBASIS BIO-ISOSIANAT TRIMER DAN SINTESISNYA MENGGUNAKAN REAKSI DIELS-ALDER",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -3562,7 +3564,7 @@
       "judul_ki": "METODE PEMBUATAN SERBUK MATERIAL MAGNETIK TIMBAL HEKSAFERIT DARI BAHAN BAKU PASIR BESI ALAM DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -3630,7 +3632,7 @@
       "judul_ki": "METODE PEMBUATAN BIO-BRIKET DENGAN NILAI KALOR TINGGI BERBAHAN TANDAN KOSONG KELAPA SAWIT (Elaeis guineensis Jacq) MELALUI DELIGNIFIKASI DAN RESIDU JELANTAH",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3658,7 +3660,7 @@
       "judul_ki": "1.\tKOMPOSISI DAN METODE PEMBUATAN AEROGEL SELULOSA BERBASIS TANDAN KOSONG KELAPA SAWIT UNTUK ADSORBEN MIKROPLASTIK",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3669,7 +3671,7 @@
       "judul_ki": "Metoda Proses Pemisahan dan Pemekatan Sediaan L-Theanin (L-The) Dalam Ekstrak Teh Hijau (Camellia sinensis} Lokal Melalui Sistem Diafiltrasi-Nanofiltrasi (DF-NF)F",
       "jenis_ki": "Paten",
       "trl": 2,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3680,7 +3682,7 @@
       "judul_ki": "PROSES PEMBUATAN BELAT GIGI BERBAHAN DASAR POLIURETAN TERMOPLASTIK (TPU) DENGAN TEKNIK 3D PRINTING",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -3725,7 +3727,7 @@
       "judul_ki": "METODE SINTESIS OLIGOMER ASAM LAKTAT MELALUI POLIKONDENSASI LANGSUNG PADA TEKANAN VAKUM RENDAH DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -4031,7 +4033,7 @@
       "judul_ki": "Proses pembuatan agar bakto dari rumput laut merah Gelidium sp dan karakteristik produk yang dihasilkan",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4059,7 +4061,7 @@
       "judul_ki": "FORMULA DAN METODE PEMBUATAN CROSSLINKER BERBASIS DISULFIDA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4274,7 +4276,7 @@
       "judul_ki": "PROSES PEMBUATAN MATERIAL TERMOELEKTRIK ZnO MELALUI TEKNIK COLD SINTERING PROCESS DENGAN IRADIASI GAMMA DAN PRODUK YANG DIHASILKANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4302,7 +4304,7 @@
       "judul_ki": "Alat dan Metode Uji Thermal Cycling untuk Phase Change Materials (PCM) dengan Sistem Pendingin Hibrida Berbasis Termoelektrik dan Sirkulasi Fluida",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4432,7 +4434,7 @@
       "judul_ki": "ALAT UJI KARAKTERISTIK TINGKAT EROSI LONGSOR DAN DEPOSISI",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -4443,7 +4445,7 @@
       "judul_ki": "FORMULASI DAN METODE PEMBUATAN PULTRUDED GLASS FIBER REINFORCED POLYMERS UNTUK STRUKTUR RUMAH TAHAN GEMPA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4454,7 +4456,7 @@
       "judul_ki": "PANEL KOMPOSIT LAMINAT MENGGUNAKAN EPOKSI/SERAT KENAF DAN BAHAN PENGUAT GRAPHENE OXIDE DENGAN TEKNIK FABRIKASI VACUUM BAGGING",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4516,7 +4518,7 @@
       "judul_ki": "PAPAN KOMPOSIT BERBAHAN POLIPROPILENA DAUR ULANG, KOKOPIT, DAN JERAMI PADI SEBAGAI BAHAN ALTERNATIF BANGUNAN PERKAPALAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -4567,7 +4569,7 @@
       "judul_ki": "BIOKOMPOSIT POLIKAPROLAKTON DAN SODIUM ALGINAT DENGAN PENAMBAHAN SELULOSA DAN LIGNIN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -4601,7 +4603,7 @@
       "judul_ki": "PROSES PEMBUATAN BETON DENGAN PENGISI ARANG HIDRO DAN HIDROGEL DARI SERAT ALAM",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -4618,7 +4620,7 @@
       "judul_ki": "PROSES PEMBUATAN SERAT NANO KARBON BERBASIS LIGNIN BIOMASSA DARI LIMBAH PULP KAYU AKASIA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Pengelolaan Lingkungan",
       "kbli": [
         {
           "rank": 1,
@@ -4686,7 +4688,7 @@
       "judul_ki": "FORMULASI BIOKOMPOSIT BERBASIS PATI TERMOPLASTIK, TEPUNG BATANG JAGUNG DAN POLI ASAM LAKTAT UNTUK APLIKASI PRODUK CETAK",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4697,7 +4699,7 @@
       "judul_ki": "Metode Sintesis Hidroksiapatit dari Limbah Cangkang Landak Laut (Arbacia tripneustes) untuk Aplikasi Scaffold Biomedis",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
@@ -4714,7 +4716,7 @@
       "judul_ki": "KOMPOSIT TERMOPLASTIK POLIPROPILENA YANG DIPERKUAT SERAT KENAF",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -4731,7 +4733,7 @@
       "judul_ki": "LAPISAN ANTI-REFLEKSI KOMPOSIT TIO₂–AL₂O₃ PADA SEL SURYA  SILIKON DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [
         {
           "rank": 1,
@@ -4799,7 +4801,7 @@
       "judul_ki": "Komposisi dan Metode Pembuatan Film Biokomposit Hibrida  WPI/Silika Dengan Penambahan Kitosan",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -4912,7 +4914,7 @@
       "judul_ki": "METODE ADSORPSI LOGAM TANAH JARANG MENGGUNAKAN  MIKROENKAPSUL NANOKOMPOSIT POLIMETIL METAKRILAT NANOTABUNG KARBON BERDINDING TUNGGAL DENGAN PERLAKUAN  PENGERINGAN BEKU,  METODE MIKROENKAPSULASI NANOKOMPOSIT POLIMETIL  METAKRILAT DAN NANOTABUNG KARBON BERDINDING TUNGGAL, METODE PEMBUATAN MIKROENKAPSUL NANOKOMPOSIT POLIMETIL  METAKRILAT/TABUNG NANO KARBON FASE NEMATIK (PMMA/LC CNT) SEBAGAI ADSORBEN SELEKTIF ION LOGAM TANAH JARANG",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Material Maju",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -5110,7 +5112,7 @@
       "judul_ki": "PATCH ANTENA SEDERHANA DENGAN RADIATOR BERBENTUK QUADCOPTER",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -5127,7 +5129,7 @@
       "judul_ki": "ALAT PENGUJI SISTEM PENDETEKSI KEGAGALAN SENSOR DEFLEKSI BIDANG KENDALI TERBANG PESAWAT TERBANG EKSPERIMENTAL",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
@@ -5144,7 +5146,7 @@
       "judul_ki": "ALAT BANTU UJI DOUBLE CANTILEVER BEAM (DCB) DENGAN SAMBUNGAN LOADING BLOCK",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [
         {
           "rank": 1,
@@ -5195,7 +5197,7 @@
       "judul_ki": "METODE BEAMFORMING ADAPTIF UNTUK LOKALISASI SUMBER INFRASONIK/INFRASOUND LETUSAN GUNUNG BERAPI",
       "jenis_ki": "Paten",
       "trl": 8,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -5212,7 +5214,7 @@
       "judul_ki": "Sistem dan Metode Pengaturan Reset On Board Computer Satelit Berbasis Real Time Clock",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -5246,7 +5248,7 @@
       "judul_ki": "SISTEM DAN METODE PENGUJIAN KARAKTERISTIK SINYAL SELULER PADA WAHANA UDARA BERDASARKAN SELANG KETINGGIAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -5291,7 +5293,7 @@
       "judul_ki": "DUDUKAN KAMERA DENGAN KEMAMPUAN PEREDAM PASIF GETARAN YANG DIPASANG PADA PESAWAT TERBANG TANPA AWAK",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Elektronik & Instrumen",
       "kbli": [
         {
           "rank": 1,
@@ -5325,7 +5327,7 @@
       "judul_ki": "Kacang Hijau Varietas Muri",
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 8,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5336,7 +5338,7 @@
       "judul_ki": "Metode pengemasan bahan makanan heterogen dalam satu wadah",
       "jenis_ki": "Paten",
       "trl": 9,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5381,7 +5383,7 @@
       "judul_ki": "Biofertizinc (Pupuk hayati peningkat kandungan Zn untuk padi/serealia)",
       "jenis_ki": "Paten",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5392,7 +5394,7 @@
       "judul_ki": "AGEN  PEMACU  PERTUMBUHAN  TANAMAN  JAGUNG  BERBASIS  FILTRAT  KULTUR Trichoderma asperellum AC.3, PROSES PEMBUATAN, DAN PENGGUNAANNYA",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -5426,7 +5428,7 @@
       "judul_ki": "SEDIAAN EKTRAK JAMUR SHIITAKE DALAM BENTUK MIKROENKAPSULASI DAN PROSES PEMBUATANNYA",
       "jenis_ki": "Paten",
       "trl": 5,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -5460,7 +5462,7 @@
       "judul_ki": "Formula dan Produk Minuman Fermentasi Sari Kacang Merah Dengan Penambahan ektrak Jahe sebagai Sumber antioksidan",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": false
@@ -5488,7 +5490,7 @@
       "judul_ki": "Produk Hidrolisat Sorgum Merah Sebagai Pangan Fungsional",
       "jenis_ki": "Paten",
       "trl": 3,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [
         {
           "rank": 1,
@@ -5505,7 +5507,7 @@
       "judul_ki": "Varietas unggul kedelai BRINUSA",
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5516,7 +5518,7 @@
       "judul_ki": "Varietas unggul kedelai BRINARA",
       "jenis_ki": "PVT (Varietas Tanaman)",
       "trl": 7,
-      "sektor_utama": "-",
+      "sektor_utama": "Pertanian & Agroindustri",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5544,7 +5546,7 @@
       "judul_ki": "Kapsul Iradiasi Sampel Analisa Aktivasi Neutron Epitermal",
       "jenis_ki": "Paten",
       "trl": 6,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Mesin & Peralatan",
       "kbli": [],
       "justifikasi": "",
       "trl_6_plus": true
@@ -5555,7 +5557,7 @@
       "judul_ki": "KOMPOSISI DAN PROSES PEMBUATAN HIDROGEL ANTIBAKTERI STERIL IRADIASI BERBAHAN DEKSTRAN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
@@ -5572,7 +5574,7 @@
       "judul_ki": "Perangkat Deteksi Intensitas Berkas Partikel/Beam Probe Pada Siklotron Yang Terintegrasi Dengan Pendingin",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
@@ -5589,7 +5591,7 @@
       "judul_ki": "PROSES PEMBUATAN HIDROGEL STERIL IRADIASI GAMMA BERBAHAN ALGINAT DAN POLIETILEN GLIKOL DIAKRILAT SEBAGAI MATRIKS PEMBAWA NANO PERAK DAN KURKUMIN",
       "jenis_ki": "Paten",
       "trl": 4,
-      "sektor_utama": "-",
+      "sektor_utama": "Industri Farmasi & Biotek",
       "kbli": [
         {
           "rank": 1,
